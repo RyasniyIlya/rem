@@ -145,6 +145,9 @@ section{padding:64px 0;border-top:1px solid var(--rule)}
 .order:hover{border-color:var(--ink)}
 .shot{background:var(--wash);border-right:1px solid var(--rule);min-height:280px}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.shot-set{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px;align-content:start}
+.shot-set img{height:auto;aspect-ratio:330/560;border-radius:6px;border:1px solid var(--rule);background:#fff}
+.shot-set img.wide{grid-column:1/-1;aspect-ratio:auto}
 .order-body{padding:24px;display:grid;gap:12px;align-content:start}
 .order-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 .order-no{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--signal);font-weight:700}
@@ -333,7 +336,11 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
       <div class="orders">
 
         <article class="order rise">
-          <div class="shot"><img src="./assets/kort.png" alt="Kort court booking interface" loading="lazy"></div>
+          <div class="shot shot-set">
+            <img class="wide" src="./assets/kort-desktop.png" alt="Kort booking widget, desktop" loading="lazy">
+            <img src="./assets/kort-mobile.png" alt="Kort booking widget, mobile" loading="lazy">
+            <img src="./assets/kort-booking.png" alt="Kort booking dialog, mobile" loading="lazy">
+          </div>
           <div class="order-body">
             <div class="order-top">
               <span class="order-no">№ 001 · <span data-en="SaaS product" data-pl="Produkt SaaS" data-uk="SaaS-продукт">SaaS product</span></span>
@@ -363,7 +370,7 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
         </article>
 
         <article class="order rise">
-          <div class="shot"><img src="./assets/b2b-base.png" alt="B2B Base fullstack interface" loading="lazy"></div>
+          <div class="shot"><img style="object-position:left top" src="./assets/b2b-base-2.png" alt="B2B Base 2.0 landing" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
               <span class="order-no">№ 002 · <span data-en="Commercial · Fullstack" data-pl="Komercyjny · Fullstack" data-uk="Комерційний · Fullstack">Commercial · Fullstack</span></span>
