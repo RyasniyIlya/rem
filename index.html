@@ -315,7 +315,7 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
     <div class="wrap">
       <div class="head rise">
         <div class="label" data-en="02 — Work" data-pl="02 — Realizacje">02 — Work</div>
-        <h2 data-en="Six builds, most live, all with source." data-pl="Sześć realizacji, większość wdrożona, wszystkie z kodem.">Six builds, most live, all with source.</h2>
+        <h2 data-en="Eight builds, most live, all with source." data-pl="Osiem realizacji, większość wdrożona, wszystkie z kodem.">Eight builds, most live, all with source.</h2>
         <p data-en="Every project below is deployed and open. Click through and read the code before you write to me."
            data-pl="Każdy projekt poniżej jest wdrożony i otwarty. Zajrzyj do kodu, zanim do mnie napiszesz.">Every project below is deployed and open. Click through and read the code before you write to me.</p>
       </div>
@@ -323,10 +323,63 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
       <div class="orders">
 
         <article class="order rise">
+          <div class="shot"><img src="./assets/kort.png" alt="Kort court booking interface" loading="lazy"></div>
+          <div class="order-body">
+            <div class="order-top">
+              <span class="order-no">№ 001 · <span data-en="SaaS product" data-pl="Produkt SaaS">SaaS product</span></span>
+              <span class="order-state" data-en="Live demo" data-pl="Demo na żywo">Live demo</span>
+            </div>
+            <h3>Kort — Court Booking</h3>
+            <dl class="spec">
+              <dt data-en="Brief" data-pl="Zadanie">Brief</dt>
+              <dd data-en="A multi-club platform for squash and tennis clubs: online court booking for players, an operations cabinet for staff, and a tournament layer for a sports federation."
+                  data-pl="Platforma dla wielu klubów squasha i tenisa: rezerwacja kortów online dla graczy, panel operacyjny dla personelu i moduł turniejowy dla federacji sportowej.">A multi-club platform for squash and tennis clubs: online court booking for players, an operations cabinet for staff, and a tournament layer for a sports federation.</dd>
+              <dt data-en="Built" data-pl="Wykonano">Built</dt>
+              <dd data-en="Booking grid, cash desk and billing, analytics, a Telegram bot with booking and AI assistant, per-club branding, role-based access (operator, federation, owner, admin, trainer), tournament brackets with ELO rating and XLSX player import. Express + Prisma API with 60 models and 140+ test files."
+                  data-pl="Siatka rezerwacji, kasa i rozliczenia, analityka, bot Telegram z rezerwacją i asystentem AI, branding per klub, dostęp oparty na rolach (operator, federacja, właściciel, admin, trener), drabinki turniejowe z rankingiem ELO i import graczy z XLSX. API na Express + Prisma z 60 modelami i ponad 140 plikami testów.">Booking grid, cash desk and billing, analytics, a Telegram bot with booking and AI assistant, per-club branding, role-based access (operator, federation, owner, admin, trainer), tournament brackets with ELO rating and XLSX player import. Express + Prisma API with 60 models and 140+ test files.</dd>
+              <dt data-en="Result" data-pl="Efekt">Result</dt>
+              <dd data-en="Prepared and shown as a live demo for a national squash federation in October 2026; outreach to clubs is under way. A security audit and remediation pass were done before the demo."
+                  data-pl="Przygotowane jako demo na żywo dla krajowej federacji squasha w październiku 2026; trwa pozyskiwanie klubów. Przed prezentacją przeprowadzono audyt bezpieczeństwa i poprawki.">Prepared and shown as a live demo for a national squash federation in October 2026; outreach to clubs is under way. A security audit and remediation pass were done before the demo.</dd>
+            </dl>
+            <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Zustand</span><span class="chip">Express</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Telegram Bot</span><span class="chip">Vitest</span></div>
+            <div class="links">
+              <a href="https://court-booking-webb.vercel.app/" target="_blank" rel="noreferrer" data-en="Open live" data-pl="Zobacz na żywo">Open live</a>
+              <a href="https://github.com/RyasniyIlya/demo-IVT" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="order rise">
+          <div class="shot"><img src="./assets/b2b-base.png" alt="B2B Base fullstack interface" loading="lazy"></div>
+          <div class="order-body">
+            <div class="order-top">
+              <span class="order-no">№ 002 · <span data-en="Commercial · Fullstack" data-pl="Komercyjny · Fullstack">Commercial · Fullstack</span></span>
+              <span class="order-state" data-en="Launch" data-pl="Wdrożenie">Launch</span>
+            </div>
+            <h3>B2B Base 2.0</h3>
+            <dl class="spec">
+              <dt data-en="Brief" data-pl="Zadanie">Brief</dt>
+              <dd data-en="The client came back after v1: full redesign to a written launch brief, plus the back office to sell company databases without me in the loop."
+                  data-pl="Klient wrócił po v1: pełny redesign według briefu startowego oraz zaplecze do sprzedaży baz firm bez mojego udziału.">The client came back after v1: full redesign to a written launch brief, plus the back office to sell company databases without me in the loop.</dd>
+              <dt data-en="Built" data-pl="Wykonano">Built</dt>
+              <dd data-en="New landing with data preview, free sample and pricing; lead capture with UTM tracking, rate limiting and Telegram notifications; admin panel to edit content, plans and payment links; lead CRM statuses; GA4 events. Node, Express, Prisma, PostgreSQL, JWT, shipped as a Docker Compose stack behind Caddy with automatic HTTPS."
+                  data-pl="Nowy landing z podglądem danych, darmową próbką i cennikiem; zbieranie leadów z UTM, limitem zapytań i powiadomieniami w Telegramie; panel admina do edycji treści, planów i linków płatności; statusy leadów w CRM; zdarzenia GA4. Node, Express, Prisma, PostgreSQL, JWT, wdrożone jako stack Docker Compose za Caddy z automatycznym HTTPS.">New landing with data preview, free sample and pricing; lead capture with UTM tracking, rate limiting and Telegram notifications; admin panel to edit content, plans and payment links; lead CRM statuses; GA4 events. Node, Express, Prisma, PostgreSQL, JWT, shipped as a Docker Compose stack behind Caddy with automatic HTTPS.</dd>
+              <dt data-en="Result" data-pl="Efekt">Result</dt>
+              <dd data-en="A repeat order from a paying client, taken from mockup to self-hosted production."
+                  data-pl="Ponowne zlecenie od płacącego klienta, od makiety do produkcji na własnym serwerze.">A repeat order from a paying client, taken from mockup to self-hosted production.</dd>
+            </dl>
+            <div class="chips"><span class="chip">React</span><span class="chip">React Query</span><span class="chip">Express</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
+            <div class="links">
+              <a href="https://github.com/RyasniyIlya/B2B-BAZA" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="order rise">
           <div class="shot"><img src="./assets/b2b-base.png" alt="B2B Base interface" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
-              <span class="order-no">№ 001 · <span data-en="Commercial" data-pl="Komercyjny">Commercial</span></span>
+              <span class="order-no">№ 003 · <span data-en="Commercial" data-pl="Komercyjny">Commercial</span></span>
               <span class="order-state" data-en="Live" data-pl="Wdrożony">Live</span>
             </div>
             <h3>B2B Base</h3>
@@ -349,7 +402,7 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
           <div class="shot"><img src="./assets/chat-app.png" alt="Secure Mini Social interface" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
-              <span class="order-no">№ 002 · <span data-en="Fullstack" data-pl="Fullstack">Fullstack</span></span>
+              <span class="order-no">№ 004 · <span data-en="Fullstack" data-pl="Fullstack">Fullstack</span></span>
               <span class="order-state" data-en="Live" data-pl="Wdrożony">Live</span>
             </div>
             <h3>Secure Mini Social</h3>
@@ -376,7 +429,7 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
           <div class="shot"><img src="./assets/urbanbite.png" alt="UrbanFood interface" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
-              <span class="order-no">№ 003 · <span data-en="App UI" data-pl="Interfejs aplikacji">App UI</span></span>
+              <span class="order-no">№ 005 · <span data-en="App UI" data-pl="Interfejs aplikacji">App UI</span></span>
               <span class="order-state" data-en="Live" data-pl="Wdrożony">Live</span>
             </div>
             <h3>UrbanFood</h3>
@@ -402,7 +455,7 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
           <div class="shot"><img src="./assets/cleanora.png" alt="ClearService booking site" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
-              <span class="order-no">№ 004 · <span data-en="Business site" data-pl="Strona firmowa">Business site</span></span>
+              <span class="order-no">№ 006 · <span data-en="Business site" data-pl="Strona firmowa">Business site</span></span>
               <span class="order-state" data-en="Live" data-pl="Wdrożony">Live</span>
             </div>
             <h3>ClearService</h3>
@@ -429,7 +482,7 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
           <div class="shot"><img src="./assets/zerno.png" alt="ZERNO coffee shop demo" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
-              <span class="order-no">№ 005 · <span data-en="Concept" data-pl="Koncept">Concept</span></span>
+              <span class="order-no">№ 007 · <span data-en="Concept" data-pl="Koncept">Concept</span></span>
               <span class="order-state" data-en="Demo" data-pl="Demo">Demo</span>
             </div>
             <h3>ZERNO</h3>
@@ -455,7 +508,7 @@ footer{padding:22px 0;border-top:1px solid var(--rule);color:var(--muted)}
           <div class="shot"><img src="./assets/zalizo.png" alt="ZALIZO gym demo" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
-              <span class="order-no">№ 006 · <span data-en="Concept" data-pl="Koncept">Concept</span></span>
+              <span class="order-no">№ 008 · <span data-en="Concept" data-pl="Koncept">Concept</span></span>
               <span class="order-state" data-en="Demo" data-pl="Demo">Demo</span>
             </div>
             <h3>ZALIZO</h3>
