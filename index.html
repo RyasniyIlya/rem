@@ -349,6 +349,33 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
   h1 mark:after,.step:after{transform:scaleX(1)}
   .progress{display:none}
 }
+/* ---------- audience chooser ---------- */
+[hidden]{display:none!important}
+html:has(.audience-dialog[open]){overflow:hidden}
+.top-actions{display:flex;align-items:center;gap:8px}
+.audience-trigger,.dialog-close{border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:500 11px var(--mono);padding:8px 10px;cursor:pointer}
+.audience-trigger:hover,.dialog-close:hover{border-color:var(--signal);color:var(--signal)}
+.audience-dialog{position:fixed;inset:0;margin:auto;width:min(700px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:clamp(18px,4vw,34px);border:1px solid var(--rule);border-radius:var(--r-lg);background:var(--paper);color:var(--ink);box-shadow:var(--shadow-lg)}
+.audience-dialog::backdrop{background:rgb(13 16 19 / .55);backdrop-filter:blur(5px)}
+.dialog-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.audience-dialog h2{font-size:clamp(26px,5vw,40px);line-height:1.08;letter-spacing:-.04em}
+.audience-dialog > p{margin:8px 0 20px;color:var(--muted);font-size:15px}
+.audience-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.audience-option{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:18px;border:1px solid var(--rule);border-radius:var(--r);background:var(--wash);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.audience-option:hover{border-color:var(--signal)}
+.audience-option strong{font-size:21px;letter-spacing:-.03em;line-height:1.2}
+.audience-description{font-size:14px;color:var(--muted)}
+.audience-action{margin-top:auto;padding-top:8px;color:var(--signal)}
+@media (max-width:980px){
+  .burger{display:inline-flex;margin-left:auto}
+  .menu{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:flex-start;gap:0;background:var(--paper);border-bottom:1px solid var(--rule);padding:8px 20px}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:12px 0}
+}
+@media (max-width:560px){
+  .audience-options{grid-template-columns:1fr}
+  .top-actions .lang,.brand em{display:none}
+}
 </style>
 </head>
 <body>
@@ -357,26 +384,86 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
 <header class="top" id="topbar">
   <div class="wrap topbar">
     <a class="brand" href="#top">Ilya Ryasniy <em data-en="React / Next.js" data-pl="React / Next.js" data-uk="React / Next.js">React / Next.js</em></a>
-    <button class="burger" id="burger" aria-label="Menu">Menu</button>
+    <button class="burger" id="burger" type="button" aria-controls="menu" aria-expanded="false" data-en="Menu" data-pl="Menu" data-uk="Меню">Menu</button>
     <ul class="menu" id="menu">
-      <li><a href="#services" data-en="Services" data-pl="Usługi" data-uk="Послуги">Services</a></li>
+      <li data-audience="freelance"><a href="#services" data-en="Services" data-pl="Usługi" data-uk="Послуги">Services</a></li>
       <li><a href="#work" data-en="Work" data-pl="Realizacje" data-uk="Роботи">Work</a></li>
-      <li><a href="#process" data-en="Process" data-pl="Proces" data-uk="Процес">Process</a></li>
+      <li data-audience="freelance"><a href="#process" data-en="Process" data-pl="Proces" data-uk="Процес">Process</a></li>
       <li><a href="#stack" data-en="Stack" data-pl="Stack" data-uk="Стек">Stack</a></li>
       <li><a href="#contact" data-en="Contact" data-pl="Kontakt" data-uk="Контакти">Contact</a></li>
     </ul>
-    <div class="lang" role="group" aria-label="Language">
-      <button id="btn-en" aria-pressed="true">EN</button>
-      <button id="btn-pl" aria-pressed="false">PL</button>
-      <button id="btn-uk" aria-pressed="false">UA</button>
+    <div class="top-actions">
+      <button class="audience-trigger" id="audience-trigger" type="button" aria-haspopup="dialog" hidden data-en="View" data-pl="Widok" data-uk="Режим">View</button>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-language="en" aria-pressed="true">EN</button>
+        <button type="button" data-language="pl" aria-pressed="false">PL</button>
+        <button type="button" data-language="uk" aria-pressed="false">UA</button>
+      </div>
     </div>
   </div>
 </header>
 
+<dialog class="audience-dialog" id="audience-dialog" aria-labelledby="audience-title" aria-describedby="audience-intro">
+  <div class="dialog-tools">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-language="en" aria-pressed="true">EN</button>
+      <button type="button" data-language="pl" aria-pressed="false">PL</button>
+      <button type="button" data-language="uk" aria-pressed="false">UA</button>
+    </div>
+    <form method="dialog">
+      <button class="dialog-close" type="submit" data-en="Close" data-pl="Zamknij" data-uk="Закрити">Close</button>
+    </form>
+  </div>
+  <h2 id="audience-title" tabindex="-1" autofocus data-en="What brings you here?" data-pl="Co Cię tu sprowadza?" data-uk="Що вас сюди привело?">What brings you here?</h2>
+  <p id="audience-intro" data-en="Choose the view that fits what you’re looking for." data-pl="Wybierz widok dopasowany do tego, czego szukasz." data-uk="Оберіть варіант, який відповідає вашій меті.">Choose the view that fits what you’re looking for.</p>
+  <div class="audience-options">
+    <button class="audience-option" type="button" data-select-audience="hire">
+      <strong data-en="I’m hiring" data-pl="Szukam do zespołu" data-uk="Шукаю в команду">I’m hiring</strong>
+      <span class="audience-description" data-en="Fullstack profile, commercial projects, technical stack, and contacts." data-pl="Profil fullstack, projekty komercyjne, technologie i kontakt." data-uk="Fullstack-профіль, комерційні проєкти, технології та контакти.">Fullstack profile, commercial projects, technical stack, and contacts.</span>
+      <span class="audience-action mono" data-en="View profile →" data-pl="Zobacz profil →" data-uk="Переглянути профіль →">View profile →</span>
+    </button>
+    <button class="audience-option" type="button" data-select-audience="freelance">
+      <strong data-en="I have a project" data-pl="Mam projekt" data-uk="Маю проєкт">I have a project</strong>
+      <span class="audience-description" data-en="Landing pages, Figma to React, web app interfaces, and ongoing support." data-pl="Landing page, wdrożenia z Figmy do Reacta, interfejsy aplikacji i stałe wsparcie." data-uk="Лендинги, реалізація з Figma в React, інтерфейси вебзастосунків і підтримка.">Landing pages, Figma to React, web app interfaces, and ongoing support.</span>
+      <span class="audience-action mono" data-en="View services →" data-pl="Zobacz usługi →" data-uk="Переглянути послуги →">View services →</span>
+    </button>
+  </div>
+</dialog>
+
 <main id="top">
 
   <!-- HERO -->
-  <section class="hero" style="border-top:0">
+  <section class="hero" data-audience="hire" style="border-top:0" hidden>
+    <div class="wrap hero-grid">
+      <div class="rise">
+        <div class="label" data-en="Ilya Ryasniy · Remote" data-pl="Ilya Ryasniy · Zdalnie" data-uk="Ілля Рясний · Віддалено">Ilya Ryasniy · Remote</div>
+        <h1 data-en="Fullstack <mark>Developer</mark>" data-pl="Programista <mark>Fullstack</mark>" data-uk="Fullstack-<mark>розробник</mark>">Fullstack <mark>Developer</mark></h1>
+        <p class="lead" data-en="I build web products with React, TypeScript, and Node.js. My work includes a court-booking platform with role-based access, and a commercial portal with an admin panel, lead tracking, and deployment."
+           data-pl="Tworzę produkty webowe w React, TypeScript i Node.js. Moje projekty obejmują platformę rezerwacji kortów z dostępem zależnym od roli oraz komercyjny portal z panelem administracyjnym, obsługą leadów i wdrożeniem."
+           data-uk="Створюю вебпродукти на React, TypeScript і Node.js. Серед моїх проєктів — платформа бронювання кортів із рольовим доступом і комерційний портал з адмінпанеллю, обліком лідів та розгортанням.">I build web products with React, TypeScript, and Node.js. My work includes a court-booking platform with role-based access, and a commercial portal with an admin panel, lead tracking, and deployment.</p>
+        <div class="cta">
+          <a class="btn btn-blue" href="#work" data-en="View projects" data-pl="Zobacz projekty" data-uk="Переглянути проєкти">View projects</a>
+          <a class="btn btn-fill" href="#contact" data-en="Discuss a role" data-pl="Porozmawiajmy o roli" data-uk="Обговорити вакансію">Discuss a role</a>
+          <a class="btn" href="https://github.com/RyasniyIlya" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+      <aside class="status rise">
+        <div class="status-head">
+          <span class="mono"><span class="dot"></span><span data-en="Open to roles" data-pl="Otwarty na oferty" data-uk="Відкритий до пропозицій">Open to roles</span></span>
+        </div>
+        <div class="status-body">
+          <dl class="kv">
+            <dt>Frontend</dt><dd>React · TypeScript</dd>
+            <dt>Backend</dt><dd>Node.js · Express</dd>
+            <dt data-en="Database" data-pl="Baza danych" data-uk="База даних">Database</dt><dd>PostgreSQL · Prisma</dd>
+            <dt data-en="Languages" data-pl="Języki" data-uk="Мови">Languages</dt><dd>UA · RU · PL · EN</dd>
+          </dl>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="hero" data-audience="freelance" style="border-top:0">
     <div class="wrap hero-grid">
       <div class="rise">
         <div class="label" data-en="Freelance developer · Remote · Invoices via registered sole proprietorship"
@@ -416,10 +503,9 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
   </section>
 
   <!-- SERVICES -->
-  <section id="services">
+  <section id="services" data-audience="freelance">
     <div class="wrap">
       <div class="head rise">
-        <div class="label" data-en="01 — Services" data-pl="01 — Usługi" data-uk="01 — Послуги">01 — Services</div>
         <h2 data-en="Four things I do, prices negotiable." data-pl="Cztery rzeczy, które robię, cena do negocjacji." data-uk="Чотири речі, які я роблю, ціна договірна.">Four things I do, prices negotiable.</h2>
         <p data-en="No hourly guessing games. You send the scope, you get a price and a delivery date the same day."
            data-pl="Bez zgadywania godzin. Wysyłasz zakres, tego samego dnia dostajesz cenę i termin."
@@ -463,16 +549,18 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
   <section id="work">
     <div class="wrap">
       <div class="head rise">
-        <div class="label" data-en="02 — Work" data-pl="02 — Realizacje" data-uk="02 — Роботи">02 — Work</div>
-        <h2 data-en="Eight builds, most live, all with source." data-pl="Osiem realizacji, większość wdrożona, wszystkie z kodem." data-uk="Вісім проєктів, більшість у продакшені, усі з кодом.">Eight builds, most live, all with source.</h2>
-        <p data-en="Every project below is deployed and open. Click through and read the code before you write to me."
-           data-pl="Każdy projekt poniżej jest wdrożony i otwarty. Zajrzyj do kodu, zanim do mnie napiszesz."
-           data-uk="Кожен проєкт нижче задеплоєний і відкритий. Перегляньте його та код, перш ніж писати мені.">Every project below is deployed and open. Click through and read the code before you write to me.</p>
+        <h2 data-en="Selected projects" data-pl="Wybrane projekty" data-uk="Вибрані проєкти">Selected projects</h2>
+        <p data-audience="hire" hidden data-en="See what I built, the technologies I used, and where to find live demos and source code."
+           data-pl="Zobacz mój wkład, użyte technologie oraz linki do wersji demo i kodu."
+           data-uk="Подивіться, що я реалізував, які технології використав і де знайти демо та вихідний код.">See what I built, the technologies I used, and where to find live demos and source code.</p>
+        <p data-audience="freelance" data-en="Commercial work, product demos, and examples of what I can build for your team."
+           data-pl="Projekty komercyjne, wersje demo produktów i przykłady tego, co mogę zbudować dla Twojego zespołu."
+           data-uk="Комерційні роботи, демоверсії продуктів і приклади того, що я можу створити для вашої команди.">Commercial work, product demos, and examples of what I can build for your team.</p>
       </div>
 
       <div class="orders">
 
-        <article class="order rise">
+        <article class="order rise" id="project-kort">
           <div class="shot shot-set">
             <img class="wide" src="./assets/kort-desktop.png" alt="Kort booking widget, desktop" loading="lazy">
             <img src="./assets/kort-mobile.png" alt="Kort booking widget, mobile" loading="lazy">
@@ -506,7 +594,7 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
           </div>
         </article>
 
-        <article class="order rise">
+        <article class="order rise" id="project-b2b">
           <div class="shot"><img style="object-position:20% top" src="./assets/b2b-base-2.png" alt="B2B Base 2.0 landing" loading="lazy"></div>
           <div class="order-body">
             <div class="order-top">
@@ -711,10 +799,9 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
   </section>
 
   <!-- PROCESS -->
-  <section id="process">
+  <section id="process" data-audience="freelance">
     <div class="wrap">
       <div class="head rise">
-        <div class="label" data-en="03 — Process" data-pl="03 — Proces" data-uk="03 — Процес">03 — Process</div>
         <h2 data-en="How a job runs, start to handover." data-pl="Jak przebiega zlecenie, od startu do przekazania." data-uk="Як іде робота: від старту до передачі.">How a job runs, start to handover.</h2>
       </div>
       <div class="steps rise">
@@ -750,7 +837,6 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
   <section id="stack">
     <div class="wrap">
       <div class="head rise">
-        <div class="label" data-en="04 — Stack" data-pl="04 — Stack" data-uk="04 — Стек">04 — Stack</div>
         <h2 data-en="What I build with." data-pl="Czym pracuję." data-uk="З чим я працюю.">What I build with.</h2>
       </div>
       <div class="stack rise">
@@ -774,7 +860,13 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
   <section id="contact">
     <div class="wrap">
       <div class="contact-box rise">
-        <div>
+        <div data-audience="hire" hidden>
+          <h2 data-en="Let’s talk about the role." data-pl="Porozmawiajmy o roli." data-uk="Обговорімо вакансію.">Let’s talk about the role.</h2>
+          <p data-en="Send me the job description or tell me what your team is building. You can reach me by email or LinkedIn."
+             data-pl="Podeślij opis stanowiska lub napisz, nad czym pracuje Twój zespół. Skontaktuj się ze mną przez e-mail lub LinkedIn."
+             data-uk="Надішліть опис вакансії або розкажіть, що створює ваша команда. Напишіть мені на пошту або в LinkedIn.">Send me the job description or tell me what your team is building. You can reach me by email or LinkedIn.</p>
+        </div>
+        <div data-audience="freelance">
           <h2 data-en="Send the scope. Price and date back within 24 hours."
               data-pl="Wyślij zakres. Cena i termin w ciągu 24 godzin."
               data-uk="Надішліть обсяг. Ціна й дата — протягом 24 годин.">Send the scope. Price and date back within 24 hours.</h2>
@@ -797,36 +889,91 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
 <footer>
   <div class="wrap foot">
     <span>© <span id="yr"></span> Ilya Ryasniy</span>
-    <span data-en="Built with Next.js. Deployed on Vercel." data-pl="Zbudowane w Next.js. Wdrożone na Vercel." data-uk="Зроблено на Next.js. Задеплоєно на Vercel.">Built with Next.js. Deployed on Vercel.</span>
+    <span data-en="Hosted on Vercel." data-pl="Hosting na Vercel." data-uk="Хостинг на Vercel.">Hosted on Vercel.</span>
   </div>
 </footer>
 
 <script>
 (function(){
   var burger=document.getElementById("burger"),menu=document.getElementById("menu");
-  burger.addEventListener("click",function(){menu.classList.toggle("open")});
-  menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){menu.classList.remove("open")})});
+  function closeMenu(){
+    menu.classList.remove("open");
+    burger.setAttribute("aria-expanded","false");
+  }
+  burger.addEventListener("click",function(){
+    burger.setAttribute("aria-expanded",menu.classList.toggle("open"));
+  });
+  menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu)});
 
   document.getElementById("yr").textContent=new Date().getFullYear();
 
   var langs={en:"en-GB",pl:"pl-PL",uk:"uk-UA"};
+  var languageButtons=document.querySelectorAll("[data-language]");
   function setLang(lang){
     document.documentElement.lang=lang;
     document.querySelectorAll("[data-"+lang+"]").forEach(function(el){
       el.innerHTML=el.getAttribute("data-"+lang);
     });
-    Object.keys(langs).forEach(function(l){
-      document.getElementById("btn-"+l).setAttribute("aria-pressed",l===lang);
+    languageButtons.forEach(function(button){
+      button.setAttribute("aria-pressed",button.dataset.language===lang);
     });
     document.getElementById("today").textContent=new Date().toLocaleDateString(langs[lang],{day:"2-digit",month:"short",year:"numeric"});
     try{localStorage.setItem("lang",lang)}catch(e){}
   }
-  Object.keys(langs).forEach(function(l){
-    document.getElementById("btn-"+l).addEventListener("click",function(){setLang(l)});
+  languageButtons.forEach(function(button){
+    button.addEventListener("click",function(){setLang(button.dataset.language)});
   });
   var saved=null;
   try{saved=localStorage.getItem("lang")}catch(e){}
-  setLang(langs[saved]?saved:"uk");
+  setLang(Object.hasOwn(langs,saved)?saved:"uk");
+
+  var dialog=document.getElementById("audience-dialog");
+  var trigger=document.getElementById("audience-trigger");
+  var audienceContent=document.querySelectorAll("[data-audience]");
+  var kort=document.getElementById("project-kort");
+  var b2b=document.getElementById("project-b2b");
+  var orders=kort.parentElement;
+  var entryUrl=new URL(window.location.href);
+  var entryMode=entryUrl.searchParams.get("view");
+
+  function setAudience(mode){
+    audienceContent.forEach(function(el){el.hidden=el.dataset.audience!==mode});
+    var featured=mode==="hire"?kort:b2b;
+    if(orders.firstElementChild!==featured) orders.prepend(featured);
+    orders.querySelectorAll(".order-no").forEach(function(label,i){
+      label.firstChild.textContent="№ "+String(i+1).padStart(3,"0")+" · ";
+    });
+  }
+
+  setAudience(entryMode==="hire"?"hire":"freelance");
+  if(typeof dialog.showModal==="function"){
+    trigger.hidden=false;
+    trigger.addEventListener("click",function(){
+      closeMenu();
+      dialog.showModal();
+    });
+    dialog.querySelectorAll("[data-select-audience]").forEach(function(button){
+      button.addEventListener("click",function(){
+        var mode=button.dataset.selectAudience;
+        setAudience(mode);
+        var url=new URL(window.location.href);
+        url.searchParams.set("view",mode);
+        var hiddenAnchor=Array.from(audienceContent).some(function(el){
+          return el.hidden && el.id && url.hash==="#"+el.id;
+        });
+        if(hiddenAnchor) url.hash="";
+        history.replaceState(history.state,"",url);
+        dialog.close();
+        var anchor=document.getElementById(url.hash.slice(1));
+        if(anchor) anchor.scrollIntoView({behavior:"instant"});
+        else window.scrollTo({top:0,behavior:"instant"});
+      });
+    });
+    dialog.addEventListener("close",function(){
+      trigger.focus({preventScroll:true});
+    });
+    if(entryMode!=="hire" && entryMode!=="freelance") dialog.showModal();
+  }
 
   var bar=document.getElementById("progress"),hdr=document.getElementById("topbar"),ticking=false;
   function onScroll(){
