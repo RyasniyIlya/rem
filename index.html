@@ -1,47 +1,57 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ilya Ryasniy — Fullstack React &amp; Next.js Developer</title>
-<meta name="description" content="Fullstack developer specializing in React, Next.js, and Node.js. Building web applications from Figma to production. Available for agency subcontracting and product teams." />
+<title>Ilya Ryasniy | Fullstack Developer · React &amp; Node.js</title>
+<meta name="description" content="Portfolio of Ilya Ryasniy, a fullstack developer working with React, TypeScript, Node.js and Laravel. Explore booking, e-commerce and B2B projects." />
 <meta name="theme-color" content="#ffffff" />
-<meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://rem-inky.vercel.app" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://rem-inky.vercel.app/" />
 
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Ilya Ryasniy — Fullstack React &amp; Next.js Developer" />
-<meta property="og:description" content="Fullstack React and Next.js developer. From Figma mockup to production. Building commercial projects and agency subcontracting." />
+<meta property="og:site_name" content="Ilya Ryasniy Portfolio" />
+<meta property="og:title" content="Ilya Ryasniy | Fullstack Developer · React &amp; Node.js" />
+<meta property="og:description" content="Explore booking, e-commerce and B2B case studies built with React, TypeScript, Node.js and Laravel." />
 <meta property="og:image" content="https://rem-inky.vercel.app/assets/og.png" />
-<meta property="og:url" content="https://rem-inky.vercel.app" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Ilya Ryasniy, fullstack developer. React, TypeScript, Node.js and Laravel." />
+<meta property="og:url" content="https://rem-inky.vercel.app/" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Ilya Ryasniy — Fullstack Developer" />
-<meta name="twitter:description" content="React, Next.js, Node.js developer. Available for agencies and product teams." />
+<meta name="twitter:title" content="Ilya Ryasniy | Fullstack Developer · React &amp; Node.js" />
+<meta name="twitter:description" content="Explore booking, e-commerce and B2B case studies built with React, TypeScript, Node.js and Laravel." />
+<meta name="twitter:image" content="https://rem-inky.vercel.app/assets/og.png" />
+<meta name="twitter:image:alt" content="Ilya Ryasniy, fullstack developer. React, TypeScript, Node.js and Laravel." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="./assets/favicon.ico" type="image/x-icon" />
+<link rel="icon" href="./assets/favicon.png" type="image/png" sizes="96x96" />
 <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Ilya Ryasniy",
-  "url": "https://rem-inky.vercel.app",
-  "jobTitle": "Fullstack Developer",
-  "description": "Fullstack React and Next.js developer. Building web applications from design to production.",
-  "knowsLanguage": ["English", "Polish", "Ukrainian", "Russian"],
-  "workLocation": {
-    "@type": "Place",
-    "name": "Remote"
-  },
-  "sameAs": [
-    "https://github.com/RyasniyIlya",
-    "https://www.linkedin.com/in/ilya-ryasniy-327068425/"
-  ],
-  "email": "ryasniyilya@gmail.com"
+  "@type": "ProfilePage",
+  "@id": "https://rem-inky.vercel.app/#profile",
+  "url": "https://rem-inky.vercel.app/",
+  "name": "Ilya Ryasniy | Fullstack Developer Portfolio",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://rem-inky.vercel.app/#ilya-ryasniy",
+    "name": "Ilya Ryasniy",
+    "url": "https://rem-inky.vercel.app/",
+    "jobTitle": "Fullstack Developer",
+    "description": "Fullstack developer with portfolio work in court booking, e-commerce and B2B applications.",
+    "knowsLanguage": ["en", "pl", "uk", "ru"],
+    "knowsAbout": ["React", "TypeScript", "Next.js", "Node.js", "Laravel", "REST APIs"],
+    "sameAs": [
+      "https://github.com/RyasniyIlya",
+      "https://www.linkedin.com/in/ilya-ryasniy-327068425/"
+    ]
+  }
 }
 </script>
 
@@ -147,6 +157,7 @@ section{padding:64px 0;border-top:1px solid var(--rule)}
 .orders{display:grid;gap:18px}
 .order{border:1px solid var(--rule);border-radius:var(--r);display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);overflow:hidden;background:#fff}
 .order:hover{border-color:var(--ink)}
+.order.order-text{grid-template-columns:minmax(0,1fr)}
 .shot{background:var(--wash);border-right:1px solid var(--rule);min-height:280px}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
 .shot-set{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px;align-content:start}
@@ -351,7 +362,7 @@ h1 mark:after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1
 }
 /* ---------- audience chooser ---------- */
 [hidden]{display:none!important}
-html:has(.audience-dialog[open]){overflow:hidden}
+html:has(dialog[open]){overflow:hidden}
 .top-actions{display:flex;align-items:center;gap:8px}
 .audience-trigger,.dialog-close{border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);color:var(--ink);font:500 11px var(--mono);padding:8px 10px;cursor:pointer}
 .audience-trigger:hover,.dialog-close:hover{border-color:var(--signal);color:var(--signal)}
@@ -366,6 +377,32 @@ html:has(.audience-dialog[open]){overflow:hidden}
 .audience-option strong{font-size:21px;letter-spacing:-.03em;line-height:1.2}
 .audience-description{font-size:14px;color:var(--muted)}
 .audience-action{margin-top:auto;padding-top:8px;color:var(--signal)}
+.order.is-openable{cursor:pointer}
+.order-open{justify-self:start;background:var(--paper);color:var(--signal);border-color:var(--rule);cursor:pointer}
+.order-open:hover{border-color:var(--signal)}
+.case-link{order:1;justify-self:start;color:var(--signal);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.project-dialog{width:min(920px,calc(100% - 32px));padding:0}
+.project-dialog-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(16px,4vw,32px);background:var(--paper);border-bottom:1px solid var(--rule)}
+.project-dialog-head h2{font-size:clamp(22px,4vw,34px)}
+.project-dialog-body{display:grid;gap:20px;padding:clamp(16px,4vw,32px)}
+.project-dialog-body h3{font-size:20px;margin-bottom:6px}
+.project-dialog-body p{color:var(--muted)}
+.project-copy{display:grid;gap:10px;max-width:76ch}
+.project-principles{margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}
+.project-principles h4{font-size:16px;letter-spacing:-.01em;margin-bottom:8px}
+.project-principles strong{color:var(--ink)}
+.project-scenario{padding:16px 18px;background:var(--wash);border:1px solid var(--rule);border-radius:var(--r)}
+.order.is-openable:focus-within{border-color:var(--signal)}
+@media (prefers-reduced-motion:no-preference){
+  .audience-dialog[open]{animation:dialog-enter .22s var(--ease) both}
+  .audience-dialog[open]::backdrop{animation:dialog-enter .18s ease-out both}
+  .project-dialog[open] .project-dialog-body{animation:project-content-enter .24s var(--ease) both}
+  @keyframes dialog-enter{from{opacity:0}to{opacity:1}}
+  @keyframes project-content-enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+.project-dialog-body .spec{grid-template-columns:minmax(0,1fr);gap:4px}
+.project-dialog-body .spec dd + dt{margin-top:10px}
+.project-dialog-body img{width:100%;max-height:360px;object-fit:contain;object-position:center;background:var(--wash);border:1px solid var(--rule);border-radius:var(--r)}
 @media (max-width:980px){
   .burger{display:inline-flex;margin-left:auto}
   .menu{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:flex-start;gap:0;background:var(--paper);border-bottom:1px solid var(--rule);padding:8px 20px}
@@ -377,6 +414,7 @@ html:has(.audience-dialog[open]){overflow:hidden}
   .top-actions .lang,.brand em{display:none}
 }
 </style>
+<noscript><style>.rise,.hero .rise > *,.stamp{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -427,6 +465,40 @@ html:has(.audience-dialog[open]){overflow:hidden}
       <span class="audience-description" data-en="Landing pages, Figma to React, web app interfaces, and ongoing support." data-pl="Landing page, wdrożenia z Figmy do Reacta, interfejsy aplikacji i stałe wsparcie." data-uk="Лендинги, реалізація з Figma в React, інтерфейси вебзастосунків і підтримка.">Landing pages, Figma to React, web app interfaces, and ongoing support.</span>
       <span class="audience-action mono" data-en="View services →" data-pl="Zobacz usługi →" data-uk="Переглянути послуги →">View services →</span>
     </button>
+  </div>
+</dialog>
+
+<dialog class="audience-dialog project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+  <div class="project-dialog-head">
+    <h2 id="project-dialog-title" tabindex="-1" autofocus></h2>
+    <form method="dialog">
+      <button class="dialog-close" type="submit" data-en="Close" data-pl="Zamknij" data-uk="Закрити">Close</button>
+    </form>
+  </div>
+  <div class="project-dialog-body">
+    <div id="project-overview"></div>
+    <div>
+      <h3 id="project-audience-title"></h3>
+      <p id="project-audience-summary"></p>
+    </div>
+    <div class="project-scenario">
+      <h3 data-en="Example in practice" data-pl="Przykład użycia" data-uk="Приклад використання">Example in practice</h3>
+      <p id="project-scenario"></p>
+    </div>
+    <div>
+      <h3 data-en="How it works" data-pl="Jak to działa" data-uk="Як це працює">How it works</h3>
+      <div class="project-copy" id="project-implementation"></div>
+    </div>
+    <div>
+      <h3 data-en="Technology stack" data-pl="Technologie" data-uk="Технологічний стек">Technology stack</h3>
+      <div id="project-stack"></div>
+      <div class="project-principles">
+        <h4 data-en="Development principles" data-pl="Zasady tworzenia oprogramowania" data-uk="Принципи розробки">Development principles</h4>
+        <div class="project-copy" id="project-principles"></div>
+      </div>
+    </div>
+    <div id="project-preview" hidden></div>
+    <div id="project-links" hidden></div>
   </div>
 </dialog>
 
@@ -549,7 +621,7 @@ html:has(.audience-dialog[open]){overflow:hidden}
   <section id="work">
     <div class="wrap">
       <div class="head rise">
-        <h2 data-en="Selected projects" data-pl="Wybrane projekty" data-uk="Вибрані проєкти">Selected projects</h2>
+        <h2 data-en="Web development projects" data-pl="Projekty webowe" data-uk="Проєкти веброзробки">Web development projects</h2>
         <p data-audience="hire" hidden data-en="See what I built, the technologies I used, and where to find live demos and source code."
            data-pl="Zobacz mój wkład, użyte technologie oraz linki do wersji demo i kodu."
            data-uk="Подивіться, що я реалізував, які технології використав і де знайти демо та вихідний код.">See what I built, the technologies I used, and where to find live demos and source code.</p>
@@ -568,23 +640,41 @@ html:has(.audience-dialog[open]){overflow:hidden}
           </div>
           <div class="order-body">
             <div class="order-top">
-              <span class="order-no">№ 001 · <span data-en="SaaS product" data-pl="Produkt SaaS" data-uk="SaaS-продукт">SaaS product</span></span>
+              <span class="order-no">№ 001 · <span data-en="Independent project" data-pl="Projekt własny" data-uk="Особистий проєкт">Independent project</span></span>
               <span class="order-state" data-en="Live demo" data-pl="Demo na żywo" data-uk="Живе демо">Live demo</span>
             </div>
             <h3>Kort — Court Booking</h3>
+            <a class="case-link" href="/projects/kort.html" data-case-link="/projects/kort.html" data-en="Kort — Court Booking case study" data-pl="Opis projektu Kort — Court Booking" data-uk="Кейс Kort — Court Booking">Kort — Court Booking case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Product idea and frontend.</strong> React, TypeScript and Zustand keep the player booking flow and club workspace in sync. A separate Vite build lets a club embed the booking widget on its own site. The same product also serves federation staff running tournaments and Elo ratings."
+                 data-pl="<strong>Idea produktu i frontend.</strong> React, TypeScript i Zustand obsługują rezerwacje graczy i panel klubu. Osobna kompilacja Vite pozwala osadzić widget na stronie klubu. Produkt wspiera także federację w prowadzeniu turniejów i rankingu Elo."
+                 data-uk="<strong>Ідея продукту й фронтенд.</strong> React, TypeScript і Zustand узгоджують сценарій бронювання з кабінетом клубу. Окрема збірка Vite дає змогу вбудувати віджет на сайт клубу. Федерація використовує платформу для турнірів і рейтингу Elo."></p>
+              <p data-en="<strong>REST API, CRUD and filtering.</strong> Express exposes resources such as courts, staff and bookings over HTTP. CRUD means creating, reading, updating and deleting records where the workflow permits it. Booking cancellation is a business action. Availability is a server-side query scoped to a club and time range, and customer search narrows the roster for staff."
+                 data-pl="<strong>REST API, CRUD i filtrowanie.</strong> Express udostępnia przez HTTP zasoby takie jak korty, personel i rezerwacje. CRUD oznacza tworzenie, odczyt, aktualizację i usuwanie rekordów tam, gdzie pozwala na to proces. Anulowanie rezerwacji jest operacją biznesową. Dostępność jest zapytaniem do serwera dla klubu i zakresu czasu, a wyszukiwarka zawęża listę klientów."
+                 data-uk="<strong>REST API, CRUD і фільтрація.</strong> Express надає через HTTP доступ до ресурсів, зокрема кортів, персоналу й бронювань. CRUD — це створення, читання, оновлення та видалення записів там, де це дозволяє сценарій. Скасування бронювання — бізнес-операція. Доступність визначає серверний запит для клубу та проміжку часу, а пошук звужує список клієнтів."></p>
+              <p data-en="<strong>OOP and SOLID.</strong> The domain is organized around entities such as clubs, courts and bookings. The single-responsibility principle shows up in separate modules for request validation, slot calculation, reporting, and payment providers. Small interfaces at integration boundaries let the booking logic work without knowing each provider’s details."
+                 data-pl="<strong>OOP i SOLID.</strong> Domena opiera się na encjach takich jak kluby, korty i rezerwacje. Zasada jednej odpowiedzialności jest widoczna w osobnych modułach walidacji, wyznaczania terminów, raportowania i płatności. Interfejsy integracji oddzielają logikę rezerwacji od szczegółów dostawców."
+                 data-uk="<strong>ООП і SOLID.</strong> Домен побудовано навколо сутностей, як-от клуби, корти й бронювання. Принцип єдиної відповідальності видно в окремих модулях валідації, розрахунку слотів, звітності й платіжних провайдерів. Інтерфейси інтеграцій відокремлюють логіку бронювання від деталей кожного провайдера."></p>
+              <p data-en="<strong>Data integrity and verification.</strong> Prisma and PostgreSQL handle persistence. A transaction keeps the time slot and rented equipment together, while authorization checks scope staff actions to their roles. Vitest covers calculations and business rules. A separate concurrency check verifies competing requests for the same booking."
+                 data-pl="<strong>Spójność danych i weryfikacja.</strong> Prisma i PostgreSQL obsługują zapis danych. Transakcja łączy rezerwację terminu i sprzętu, a kontrola dostępu ogranicza działania personelu do jego roli. Vitest sprawdza obliczenia i reguły biznesowe. Osobny test sprawdza równoczesne próby rezerwacji."
+                 data-uk="<strong>Цілісність даних і перевірка.</strong> Prisma та PostgreSQL відповідають за збереження даних. Транзакція об’єднує бронювання часу й оренду інвентарю, а перевірки доступу обмежують дії персоналу його роллю. Vitest перевіряє розрахунки й правила. Окремо перевіряється конкуренція запитів за одне бронювання."></p>
+            </template>
+            <template data-project-scenario data-en="A player books a court from the club’s site. Staff can move the reservation if the schedule changes, and the owner can use the occupancy dashboard to spot underused hours." data-pl="Gracz rezerwuje kort ze strony klubu. Personel może przenieść rezerwację przy zmianie grafiku, a właściciel widzi mniej popularne godziny w raporcie obłożenia." data-uk="Гравець бронює корт із сайту клубу. Персонал може перенести запис при зміні розкладу, а власник бачить години з низьким завантаженням у звіті."></template>
+            <template data-project-hire data-en="I built the club and player workflows across the React interface and booking API. The engineering focus was keeping bookings consistent under concurrent requests and giving each role the right tools." data-pl="Zbudowałem ścieżki klubu i gracza w React oraz w API rezerwacji. Skupiłem się na spójności równoczesnych rezerwacji i osobnych narzędziach dla różnych ról." data-uk="Я розробив сценарії клубу й гравця в React та API. Основні завдання — узгодженість одночасних бронювань і окремі інструменти для кожної ролі."></template>
+            <template data-project-freelance data-en="A club can embed booking on its website or use a hosted club page. Staff handle reservations and promotions, owners see revenue and occupancy, and the federation can run tournaments with Elo ratings." data-pl="Klub może osadzić rezerwacje na swojej stronie lub korzystać z publicznej strony klubu. Personel obsługuje rezerwacje i promocje, właściciel widzi przychody i obłożenie, a federacja prowadzi turnieje z rankingiem Elo." data-uk="Клуб може вбудувати бронювання на свій сайт або користуватися публічною сторінкою клубу. Персонал веде записи й акції, власник бачить виручку та завантаження, а федерація проводить турніри з рейтингом Elo."></template>
+            <template data-project-methods data-en="The widget is a separate Vite bundle with isolated styles. The API validates requests with Zod and uses Luxon to convert local club hours to UTC, including clock changes. A concurrent booking check expects one success and conflicts for the rest. Owner analytics use testable calculation functions. Customer exports require owner access and are logged." data-pl="Widget ma osobną paczkę Vite i izolowane style. API waliduje żądania w Zod, a Luxon przelicza godziny klubu na UTC, także przy zmianie czasu. Test równoczesnych rezerwacji oczekuje jednego sukcesu i konfliktów dla pozostałych prób. Obliczenia analityczne są testowalne. Eksport klientów wymaga uprawnień właściciela i jest rejestrowany." data-uk="Віджет збирається окремим пакетом Vite та має ізольовані стилі. API перевіряє запити через Zod, а Luxon переводить місцеві години клубу в UTC з урахуванням зміни часу. Перевірка одночасних бронювань очікує один успіх і конфлікти для решти. Розрахунки аналітики можна тестувати окремо. Експорт клієнтів доступний власнику й фіксується в журналі."></template>
+            <template data-project-implementation data-en="The React interface uses Zustand for client state. Express exposes the API, and Prisma connects it to PostgreSQL for bookings, club roles, and tournament data. Role-based access gives the federation, owners, and club admins separate workspaces. Owner dashboards and automated AI reports serve different workflows. Vitest covers application behavior." data-pl="Interfejs React używa Zustand do zarządzania stanem. API w Express korzysta z Prisma i PostgreSQL do obsługi rezerwacji, ról i turniejów. Federacja, właściciele i administratorzy mają osobne panele. Analityka właściciela i automatyczne raporty AI wspierają różne zadania. Vitest służy do testowania aplikacji." data-uk="Інтерфейс на React використовує Zustand для стану. API на Express працює з Prisma та PostgreSQL, де зберігаються бронювання, ролі й турнірні дані. Федерація, власники й адміністратори мають окремі кабінети. Дашборди для власників і автоматичні ШІ-звіти вирішують різні завдання. Vitest використовується для тестування."></template>
             <dl class="spec">
-              <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
-              <dd data-en="A multi-club platform for squash and tennis clubs: online court booking for players, an operations cabinet for staff, and a tournament layer for a sports federation."
-                  data-pl="Platforma dla wielu klubów squasha i tenisa: rezerwacja kortów online dla graczy, panel operacyjny dla personelu i moduł turniejowy dla federacji sportowej."
-                  data-uk="Платформа для мережі клубів сквошу й тенісу: онлайн-бронювання кортів для гравців, операційний кабінет для персоналу та турнірний модуль для спортивної федерації.">A multi-club platform for squash and tennis clubs: online court booking for players, an operations cabinet for staff, and a tournament layer for a sports federation.</dd>
-              <dt data-en="Built" data-pl="Wykonano" data-uk="Зроблено">Built</dt>
-              <dd data-en="Booking grid, cash desk and billing, analytics, a Telegram bot with booking and AI assistant, per-club branding, role-based access (operator, federation, owner, admin, trainer), tournament brackets with ELO rating and XLSX player import. Express + Prisma API with 60 models and 140+ test files."
-                  data-pl="Siatka rezerwacji, kasa i rozliczenia, analityka, bot Telegram z rezerwacją i asystentem AI, branding per klub, dostęp oparty na rolach (operator, federacja, właściciel, admin, trener), drabinki turniejowe z rankingiem ELO i import graczy z XLSX. API na Express + Prisma z 60 modelami i ponad 140 plikami testów."
-                  data-uk="Сітка бронювань, каса й білінг, аналітика, Telegram-бот із бронюванням та AI-асистентом, брендинг для кожного клубу, доступ за ролями (оператор, федерація, власник, адміністратор, тренер), турнірні сітки з рейтингом ELO та імпорт гравців з XLSX. API на Express + Prisma з 60 моделями та понад 140 тестовими файлами.">Booking grid, cash desk and billing, analytics, a Telegram bot with booking and AI assistant, per-club branding, role-based access (operator, federation, owner, admin, trainer), tournament brackets with ELO rating and XLSX player import. Express + Prisma API with 60 models and 140+ test files.</dd>
-              <dt data-en="Result" data-pl="Efekt" data-uk="Результат">Result</dt>
-              <dd data-en="Prepared and shown as a live demo for a national squash federation in October 2026; outreach to clubs is under way. A security audit and remediation pass were done before the demo."
-                  data-pl="Przygotowane jako demo na żywo dla krajowej federacji squasha w październiku 2026; trwa pozyskiwanie klubów. Przed prezentacją przeprowadzono audyt bezpieczeństwa i poprawki."
-                  data-uk="Підготовлено й показано як живе демо національній федерації сквошу в жовтні 2026 року; триває залучення клубів. Перед демо проведено аудит безпеки та виправлення.">Prepared and shown as a live demo for a national squash federation in October 2026; outreach to clubs is under way. A security audit and remediation pass were done before the demo.</dd>
+              <dt data-en="Origin" data-pl="Geneza" data-uk="Історія">Origin</dt>
+              <dd data-en="Developed as a commercial proposal for the Squash Federation of Ukraine and presented as a live demo in October 2026. The proposal did not move forward, and I continued developing Kort independently as a personal project." data-pl="Projekt powstał jako propozycja komercyjna dla Ukraińskiej Federacji Squasha i został zaprezentowany jako działające demo w październiku 2026 r. Propozycja nie przeszła do kolejnego etapu, więc kontynuowałem rozwój Kort jako własnego projektu." data-uk="Розробив Kort як комерційну пропозицію для Федерації сквошу України та показав робоче демо в жовтні 2026 року. Пропозиція не отримала подальшого схвалення, і я продовжив розвивати Kort як особистий проєкт.">Developed as a commercial proposal for the Squash Federation of Ukraine and presented as a live demo in October 2026. The proposal did not move forward, and I continued developing Kort independently as a personal project.</dd>
+              <dt data-en="Roles" data-pl="Role" data-uk="Ролі">Roles</dt>
+              <dd data-en="Separate access and workspaces for club owners, club admins, and federation staff. Players have personal accounts for booking, rescheduling, and tracking achievements." data-pl="Oddzielne uprawnienia i panele dla właścicieli klubów, administratorów i pracowników federacji. Gracze mają konta do rezerwowania kortów, zmiany terminów i śledzenia osiągnięć." data-uk="Окремий доступ і кабінети для власників клубів, адміністраторів і представників федерації. Гравці мають особисті кабінети для бронювання, перенесення записів і перегляду досягнень.">Separate access and workspaces for club owners, club admins, and federation staff. Players have personal accounts for booking, rescheduling, and tracking achievements.</dd>
+              <dt data-en="Tournaments" data-pl="Turnieje" data-uk="Турніри">Tournaments</dt>
+              <dd data-en="Tournament brackets and an Elo rating system for players." data-pl="Drabinki turniejowe i system rankingowy Elo dla graczy." data-uk="Турнірні сітки та рейтингова система Elo для гравців.">Tournament brackets and an Elo rating system for players.</dd>
+              <dt data-en="Club operations" data-pl="Obsługa klubu" data-uk="Робота клубу">Club operations</dt>
+              <dd data-en="Booking calendar, cash desk and billing, configurable discounts and promotions, and a Telegram bot for bookings. Excel templates support importing existing client lists and exporting data." data-pl="Kalendarz rezerwacji, kasa i rozliczenia, konfigurowalne rabaty i promocje oraz bot Telegram do rezerwacji. Szablony Excela umożliwiają import istniejących list klientów i eksport danych." data-uk="Календар бронювань, каса й розрахунки, налаштовувані знижки та акції, Telegram-бот для бронювання. Шаблони Excel дають змогу імпортувати наявні списки клієнтів і експортувати дані.">Booking calendar, cash desk and billing, configurable discounts and promotions, and a Telegram bot for bookings. Excel templates support importing existing client lists and exporting data.</dd>
+              <dt data-en="Analytics" data-pl="Analityka" data-uk="Аналітика">Analytics</dt>
+              <dd data-en="Club owners have detailed analytics dashboards. Admins can use an AI tool that generates reports automatically." data-pl="Właściciele klubów mają dostęp do szczegółowych paneli analitycznych. Administratorzy mogą korzystać z narzędzia AI, które automatycznie generuje raporty." data-uk="Власники клубів мають детальні аналітичні дашборди. Адміністратори можуть користуватися ШІ-інструментом, який автоматично формує звіти.">Club owners have detailed analytics dashboards. Admins can use an AI tool that generates reports automatically.</dd>
             </dl>
             <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Zustand</span><span class="chip">Express</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Telegram Bot</span><span class="chip">Vitest</span></div>
             <div class="links">
@@ -602,6 +692,17 @@ html:has(.audience-dialog[open]){overflow:hidden}
               <span class="order-state" data-en="Launch" data-pl="Wdrożenie" data-uk="Запуск">Launch</span>
             </div>
             <h3>B2B Base 2.0</h3>
+            <a class="case-link" href="/projects/b2b-base-2.html" data-case-link="/projects/b2b-base-2.html" data-en="B2B Base 2.0 case study" data-pl="Opis projektu B2B Base 2.0" data-uk="Кейс B2B Base 2.0">B2B Base 2.0 case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>REST and separation of concerns.</strong> React Query manages server data in the Vite client. Express owns lead validation and admin access. Prisma and PostgreSQL persist content and lead states. Campaign attribution, notifications, and deployment are separate from the display layer."
+                 data-pl="<strong>REST i podział odpowiedzialności.</strong> React Query zarządza danymi w kliencie Vite. Express odpowiada za walidację zgłoszeń i dostęp do panelu. Prisma i PostgreSQL zapisują treści i statusy. Atrybucja, powiadomienia i wdrożenie są oddzielone od prezentacji."
+                 data-uk="<strong>REST і розподіл відповідальності.</strong> React Query керує серверними даними у Vite-клієнті. Express відповідає за валідацію заявок і доступ до адмінпанелі. Prisma та PostgreSQL зберігають контент і статуси. Атрибуція, сповіщення й розгортання відокремлені від презентації."></p>
+            </template>
+            <template data-project-scenario data-en="A visitor previews companies in one region and requests a sample. The owner sees the inquiry, updates its status, and can edit the offer or payment link from the same admin panel." data-pl="Odwiedzający przegląda firmy w jednym regionie i prosi o próbkę. Właściciel może zmienić status zgłoszenia oraz edytować ofertę lub link płatności w panelu." data-uk="Відвідувач переглядає компанії в одному регіоні й запитує зразок. Власник може змінити статус заявки та відредагувати пропозицію чи платіжне посилання в адмінпанелі."></template>
+            <template data-project-hire data-en="I turned the launch brief into a customer-facing landing page, a REST-backed admin area, and a deployment. The same API supplies editable content and accepts lead submissions." data-pl="Przełożyłem brief wdrożenia na landing page, panel oparty na REST API oraz wdrożenie. Jedno API dostarcza edytowalne treści i przyjmuje zgłoszenia." data-uk="Я реалізував за брифом лендинг, адмінпанель на REST API та розгортання. API надає редагований вміст і приймає заявки."></template>
+            <template data-project-freelance data-en="Visitors can preview companies by region and request a sample. The owner can update pricing and payment links in the admin panel and track inquiry status there." data-pl="Odwiedzający mogą przeglądać firmy według regionu i poprosić o próbkę. Właściciel może zmieniać ceny i linki płatności w panelu oraz śledzić status zapytań." data-uk="Відвідувачі можуть переглядати компанії за регіонами й отримати зразок. Власник може змінювати ціни й платіжні посилання в адмінпанелі та відстежувати статуси заявок."></template>
+            <template data-project-methods data-en="The Vite client reads the hero content, proof figures, database listings, FAQ, and plans from the API. A regional filter limits the records in the preview. Form requests are rate-limited, campaign tags travel with the lead, and GA4 is configured for the production domain." data-pl="Klient Vite pobiera z API treści głównej sekcji, liczby, listę baz, FAQ i plany. Filtr regionalny zawęża podgląd. Formularz ma limit żądań, lead zawiera oznaczenia kampanii, a GA4 jest skonfigurowane dla domeny produkcyjnej." data-uk="Клієнт Vite отримує з API вміст першого екрана, показники, список баз, FAQ і тарифи. Регіональний фільтр звужує вибірку. Форма має обмеження частоти запитів, заявки містять мітки кампаній, а GA4 налаштовано для виробничого домену."></template>
+            <template data-project-implementation data-en="The React interface uses React Query for API data. Express handles lead submissions and admin requests, with JWT for admin access and Prisma for PostgreSQL. Lead submissions carry campaign tags and trigger Telegram notifications. Docker Compose runs the deployment, and Caddy handles HTTPS." data-pl="Interfejs React pobiera dane z API przez React Query. Express obsługuje leady i żądania panelu, JWT kontroluje dostęp, a Prisma łączy aplikację z PostgreSQL. Zgłoszenia zapisują oznaczenia kampanii i wyzwalają powiadomienia Telegram. Docker Compose uruchamia usługi, a Caddy obsługuje HTTPS." data-uk="Інтерфейс React отримує дані через React Query. Express обробляє заявки та запити адмінпанелі, JWT контролює доступ, а Prisma працює з PostgreSQL. Заявки зберігають мітки кампаній і запускають сповіщення в Telegram. Docker Compose запускає сервіси, а Caddy забезпечує HTTPS."></template>
             <dl class="spec">
               <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
               <dd data-en="The client came back after v1: full redesign to a written launch brief, plus the back office to sell company databases without me in the loop."
@@ -623,6 +724,83 @@ html:has(.audience-dialog[open]){overflow:hidden}
           </div>
         </article>
 
+        <article class="order order-text rise" id="project-fitnessmir">
+          <div class="order-body">
+            <div class="order-top">
+              <span class="order-no">№ 003 · <span data-en="Client project · E-commerce" data-pl="Projekt dla klienta · E-commerce" data-uk="Клієнтський проєкт · E-commerce">Client project · E-commerce</span></span>
+            </div>
+            <h3>Fitnessmir</h3>
+            <a class="case-link" href="/projects/fitnessmir.html" data-case-link="/projects/fitnessmir.html" data-en="Fitnessmir case study" data-pl="Opis projektu Fitnessmir" data-uk="Кейс Fitnessmir">Fitnessmir case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Incremental modernization.</strong> Laravel and Blade keep the established page and order flows, while React and TypeScript add behavior to search, cart, and checkout. Price and stock are checked on the server. Redirects preserve access from older product URLs during the SEO migration."
+                 data-pl="<strong>Stopniowa modernizacja.</strong> Laravel i Blade zachowują istniejące ścieżki stron i zamówień, a React i TypeScript obsługują wyszukiwanie, koszyk i zakupy. Serwer sprawdza ceny i stan. Przekierowania zachowują dostęp ze starych adresów produktów."
+                 data-uk="<strong>Поступова модернізація.</strong> Laravel і Blade зберігають наявні сценарії сайту й замовлень, а React і TypeScript додають інтерактивність пошуку, кошика й оформлення. Сервер перевіряє ціну та наявність. Редиректи зберігають доступ зі старих адрес товарів."></p>
+            </template>
+            <template data-project-scenario data-en="A shopper opens an old product link, lands on the current Ukrainian page, and goes to checkout. The store rechecks the price and availability before the shopper selects a Nova Post pickup point and payment method." data-pl="Kupujący otwiera stary link do produktu, trafia na aktualną ukraińską stronę i przechodzi do zamówienia. Sklep sprawdza cenę i dostępność przed wyborem punktu Nova Post i sposobu płatności." data-uk="Покупець відкриває старе посилання на товар, переходить на актуальну українськомовну сторінку й оформлює замовлення. Магазин перевіряє ціну та наявність перед вибором відділення Нової пошти й оплати."></template>
+            <template data-project-hire data-en="I worked within an existing Laravel store, tracing how front-end interactions reach server-side order handling, delivery, and payment. The project involved changes around security, shopping flows, and technical SEO." data-pl="Pracowałem w istniejącym sklepie Laravel, śledząc połączenia frontendu z zamówieniami, dostawą i płatnościami. Zakres obejmował bezpieczeństwo, ścieżkę zakupową i techniczne SEO." data-uk="Я працював у наявному магазині на Laravel і розібрався, як фронтенд взаємодіє із замовленнями, доставкою та оплатою. Робота охоплювала безпеку, шлях покупки й технічне SEO."></template>
+            <template data-project-freelance data-en="The modernization focuses on protecting store operations, making products easier to find and buy, and directing visitors from old search links to current Ukrainian pages." data-pl="Modernizacja skupia się na ochronie obsługi sklepu, wygodniejszym wyszukiwaniu i zakupie oraz przekierowaniu starych linków na aktualne ukraińskie strony." data-uk="Модернізація зосереджена на захисті магазину, зручному пошуку й оформленні покупки та перенаправленні зі старих посилань на актуальні українськомовні сторінки."></template>
+            <template data-project-methods data-en="The security work covers admin access, uploads, and validation of incoming data. Checkout connects Nova Post location selection with the order and supports monobank payment flows. The SEO work covers redirects, metadata, a sitemap, and a product feed." data-pl="Prace nad bezpieczeństwem obejmują panel, przesyłanie plików i walidację danych. Zamówienie zapisuje wybraną placówkę Nova Post i obsługuje płatności monobank. Zakres SEO obejmuje przekierowania, metadane, mapę strony i feed produktowy." data-uk="Робота з безпекою охоплює доступ до адмінпанелі, завантаження файлів і валідацію даних. Замовлення враховує вибране відділення Нової пошти й підтримує сценарії оплати monobank. SEO охоплює редиректи, метадані, карту сайту й товарний фід."></template>
+            <template data-project-implementation data-en="Laravel renders pages with Blade, while React and TypeScript power interactive search, cart, and checkout. Laravel handles server-side order processing and MySQL stores shop data. At checkout, the server checks current prices and stock and connects the order to the selected delivery and payment options. Redirects connect old addresses to Ukrainian URLs." data-pl="Laravel renderuje strony w Blade, a React i TypeScript obsługują wyszukiwanie, koszyk i zakupy. Laravel przetwarza zamówienia, a MySQL przechowuje dane sklepu. Przy zakupie serwer sprawdza ceny i dostępność oraz obsługuje wybrane opcje dostawy i płatności. Przekierowania łączą stare adresy z ukraińskimi URL-ami." data-uk="Laravel формує сторінки через Blade, а React і TypeScript відповідають за пошук, кошик та оформлення. Laravel обробляє замовлення, а MySQL зберігає дані магазину. Під час оформлення сервер перевіряє ціни й наявність та враховує вибрані способи доставки й оплати. Редиректи ведуть зі старих адрес на українськомовні URL."></template>
+            <dl class="spec" data-audience="hire" hidden>
+              <dt data-en="Context" data-pl="Kontekst" data-uk="Контекст">Context</dt>
+              <dd data-en="Commercial work on an existing Ukrainian fitness equipment store with a catalogue, checkout, and an order management panel."
+                  data-pl="Praca komercyjna przy istniejącym ukraińskim sklepie ze sprzętem fitness, z katalogiem, procesem zakupowym i panelem obsługi zamówień."
+                  data-uk="Комерційна робота над наявним українським магазином фітнес-обладнання з каталогом, оформленням покупок і панеллю керування замовленнями.">Commercial work on an existing Ukrainian fitness equipment store with a catalogue, checkout, and an order management panel.</dd>
+              <dt data-en="Architecture" data-pl="Architektura" data-uk="Архітектура">Architecture</dt>
+              <dd data-en="Worked in a Laravel, Blade, and MySQL codebase where React and TypeScript handle interactive search, cart, and checkout. Traced how those flows connect to server-side order logic, Nova Post delivery, and monobank payments."
+                  data-pl="Praca z kodem Laravel, Blade i MySQL, w którym React i TypeScript obsługują interaktywne wyszukiwanie, koszyk i finalizację zakupu. Analiza połączeń z logiką zamówień, dostawą Nova Post i płatnościami monobank."
+                  data-uk="Робота з кодом Laravel, Blade і MySQL, де React і TypeScript відповідають за інтерактивний пошук, кошик та оформлення замовлення. Аналіз зв’язків із серверною логікою замовлень, доставкою Новою поштою та оплатою через monobank.">Worked in a Laravel, Blade, and MySQL codebase where React and TypeScript handle interactive search, cart, and checkout. Traced how those flows connect to server-side order logic, Nova Post delivery, and monobank payments.</dd>
+            </dl>
+            <dl class="spec" data-audience="freelance">
+              <dt data-en="Scope" data-pl="Zakres" data-uk="Завдання">Scope</dt>
+              <dd data-en="Modernization of an existing online store for fitness equipment, with security as a priority."
+                  data-pl="Modernizacja istniejącego sklepu ze sprzętem fitness z naciskiem na bezpieczeństwo."
+                  data-uk="Модернізація наявного інтернет-магазину фітнес-обладнання з пріоритетом на безпеку.">Modernization of an existing online store for fitness equipment, with security as a priority.</dd>
+              <dt data-en="Security" data-pl="Bezpieczeństwo" data-uk="Безпека">Security</dt>
+              <dd data-en="Security hardening focused on admin access, file uploads, and server-side validation of catalogue and order inputs."
+                  data-pl="Wzmocnienie zabezpieczeń w obszarach dostępu do panelu, przesyłania plików oraz walidacji danych katalogu i zamówień po stronie serwera."
+                  data-uk="Посилення захисту доступу до адмінпанелі, завантаження файлів і серверної перевірки даних каталогу й замовлень.">Security hardening focused on admin access, file uploads, and server-side validation of catalogue and order inputs.</dd>
+              <dt data-en="Shopping &amp; SEO" data-pl="Zakupy i SEO" data-uk="Покупки й SEO">Shopping &amp; SEO</dt>
+              <dd data-en="Worked on making search, cart, and checkout easier to use. Technical SEO work covered Ukrainian URLs, redirects from old addresses, and search metadata."
+                  data-pl="Prace nad wygodą wyszukiwania, koszyka i finalizacji zakupu. Techniczne SEO obejmowało ukraińskie adresy URL, przekierowania ze starych adresów i metadane."
+                  data-uk="Робота над зручністю пошуку, кошика й оформлення замовлення. Технічне SEO охоплювало українськомовні URL, перенаправлення зі старих адрес і метадані.">Worked on making search, cart, and checkout easier to use. Technical SEO work covered Ukrainian URLs, redirects from old addresses, and search metadata.</dd>
+            </dl>
+            <div class="chips"><span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Blade</span><span class="chip">React</span><span class="chip">TypeScript</span></div>
+          </div>
+        </article>
+
+        <article class="order order-text rise" id="project-zapad">
+          <div class="order-body">
+            <div class="order-top">
+              <span class="order-no">№ 004 · <span data-en="Lead capture" data-pl="Pozyskiwanie zgłoszeń" data-uk="Збір заявок">Lead capture</span></span>
+              <span class="order-state" data-en="Demo configuration" data-pl="Konfiguracja demo" data-uk="Демонстраційна конфігурація">Demo configuration</span>
+            </div>
+            <h3>ЗАПАД</h3>
+            <a class="case-link" href="/projects/zapad.html" data-case-link="/projects/zapad.html" data-en="ЗАПАД case study" data-pl="Opis projektu ЗАПАД" data-uk="Кейс ЗАПАД">ЗАПАД case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Validate, persist, deliver.</strong> Node.js validates incoming form data, stores the accepted lead on a persistent host, then delivers notifications by channel. Retry and duplicate handling protect the form workflow when a provider or connection fails."
+                 data-pl="<strong>Walidacja, zapis i dostawa.</strong> Node.js sprawdza dane formularza, zapisuje zgłoszenie na trwałym dysku i wysyła powiadomienia osobnymi kanałami. Ponowienia i obsługa duplikatów wspierają działanie przy awarii dostawcy lub połączenia."
+                 data-uk="<strong>Перевірка, запис і доставка.</strong> Node.js перевіряє дані форми, зберігає прийняту заявку на постійному диску та надсилає сповіщення за каналами. Повтори й обробка дублікатів підтримують роботу форми при збої сервісу або з’єднання."></p>
+            </template>
+            <template data-project-scenario data-en="A prospective customer fills in a form with contact details and requirements. In a configured deployment the manager receives the request through Telegram or email. On a persistent host the saved request remains available for retry if a delivery channel fails." data-pl="Potencjalny klient podaje dane kontaktowe i wymagania. Po konfiguracji opiekun otrzymuje zgłoszenie w Telegramie lub pocztą. Na hoście z trwałym dyskiem zapisane zgłoszenie można wysłać ponownie w razie awarii kanału." data-uk="Потенційний клієнт залишає контакти й вимоги. Після налаштування менеджер отримує заявку в Telegram або поштою. На хості з постійним диском збережену заявку можна повторно надіслати після збою каналу."></template>
+            <template data-project-hire data-en="I built the site and the lead-handling backend from scratch. The main decisions were to save leads before notifying staff, track delivery by channel, and test failure and repeat submissions." data-pl="Zbudowałem stronę i backend zgłoszeń od podstaw. Najważniejsze decyzje to zapis przed powiadomieniem, śledzenie dostawy według kanału i testowanie błędów oraz ponownych zgłoszeń." data-uk="Я створив сайт і сервер обробки заявок з нуля. Основні рішення — зберігати заявки перед сповіщенням, відстежувати доставку за каналами й тестувати збої та повторні надсилання."></template>
+            <template data-project-freelance data-en="Two forms capture customer requirements for a manager. The site can send notifications through the company's existing Telegram bot or email. Demo mode lets the team try the flow before connecting real recipients." data-pl="Dwa formularze zbierają wymagania klientów dla opiekuna. Strona może wysyłać powiadomienia przez istniejącego bota Telegram lub e-mail. Tryb demo pozwala sprawdzić działanie przed podłączeniem odbiorców." data-uk="Дві форми збирають вимоги клієнтів для менеджера. Сайт може надсилати сповіщення через наявного Telegram-бота або пошту. Деморежим дає змогу перевірити процес до підключення реальних отримувачів."></template>
+            <template data-project-implementation data-en="The JavaScript frontend sends forms to a Node.js server. The server validates requests, limits repeated attempts, and can notify a manager through Telegram and Resend. The existing bot is reused for notifications with its commands and workflows intact." data-pl="Frontend JavaScript wysyła formularze do serwera Node.js. Serwer sprawdza zgłoszenia, ogranicza liczbę prób i może powiadamiać opiekuna przez Telegram i Resend. Istniejący bot służy do powiadomień z zachowaniem jego komend i scenariuszy." data-uk="Фронтенд на JavaScript надсилає форми на сервер Node.js. Сервер перевіряє заявки, обмежує частоту спроб і може сповіщати менеджера через Telegram і Resend. Наявний бот використовується для сповіщень зі збереженням його команд і сценаріїв."></template>
+            <template data-project-methods data-en="On a persistent Node.js host, the server saves each lead privately before delivery and retries failed channels with increasing delays. Automated HTTP and browser tests cover validation, delivery failures, and repeat submissions. GA4 records form events after analytics consent, with contact details kept out of analytics." data-pl="Na hoście Node.js z trwałym dyskiem serwer zapisuje zgłoszenie w prywatnym miejscu przed wysyłką i ponawia tylko nieudane kanały z rosnącym odstępem. Testy HTTP i przeglądarkowe obejmują walidację, błędy dostawy i ponowienia. GA4 rejestruje zdarzenia po zgodzie, bez danych kontaktowych." data-uk="На хості Node.js із постійним диском сервер зберігає заявку приватно перед доставкою та повторює лише невдалі канали зі збільшенням інтервалу. HTTP- і браузерні тести покривають валідацію, збої доставки й повторні надсилання. GA4 фіксує події форм після згоди без контактних даних."></template>
+            <dl class="spec">
+              <dt data-en="Brief" data-pl="Zadanie" data-uk="Завдання">Brief</dt>
+              <dd data-en="Build a lead-generation site with two forms and a way to deliver inquiries to a manager."
+                  data-pl="Stworzenie strony z dwoma formularzami i przekazywaniem zgłoszeń do opiekuna."
+                  data-uk="Створити сайт із двома формами для збору й передачі заявок менеджеру.">Build a lead-generation site with two forms and a way to deliver inquiries to a manager.</dd>
+              <dt data-en="Status" data-pl="Status" data-uk="Статус">Status</dt>
+              <dd data-en="The documented setup uses demo mode. Launch depends on approved branding, business details, and delivery recipients."
+                  data-pl="Udokumentowana konfiguracja działa w trybie demo. Uruchomienie zależy od zatwierdzenia marki, danych firmy i odbiorców powiadomień."
+                  data-uk="Задокументоване налаштування працює в деморежимі. Запуск залежить від затвердження бренду, реквізитів і отримувачів сповіщень.">The documented setup uses demo mode. Launch depends on approved branding, business details, and delivery recipients.</dd>
+            </dl>
+            <div class="chips"><span class="chip">Node.js</span><span class="chip">JavaScript</span><span class="chip">HTML/CSS</span><span class="chip">Telegram Bot API</span><span class="chip">Resend</span><span class="chip">GA4</span></div>
+          </div>
+        </article>
+
         <article class="order rise">
           <div class="shot"><img src="./assets/b2b-base.png" alt="B2B Base interface" loading="lazy"></div>
           <div class="order-body">
@@ -631,6 +809,17 @@ html:has(.audience-dialog[open]){overflow:hidden}
               <span class="order-state" data-en="Live" data-pl="Wdrożony" data-uk="Онлайн">Live</span>
             </div>
             <h3>B2B Base</h3>
+            <a class="case-link" href="/projects/b2b-base.html" data-case-link="/projects/b2b-base.html" data-en="B2B Base case study" data-pl="Opis projektu B2B Base" data-uk="Кейс B2B Base">B2B Base case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Data-driven interface.</strong> React and TypeScript keep the directory view and filters together. Node.js and Prisma provide a distinct data layer for company records, so browsing controls can evolve independently of storage."
+                 data-pl="<strong>Interfejs oparty na danych.</strong> React i TypeScript łączą widok katalogu z filtrami. Node.js i Prisma tworzą osobną warstwę danych firm, więc interfejs można rozwijać niezależnie od zapisu."
+                 data-uk="<strong>Інтерфейс на основі даних.</strong> React і TypeScript об’єднують каталог і фільтри. Node.js і Prisma формують окремий шар даних компаній, тож елементи перегляду можна розвивати незалежно від зберігання."></p>
+            </template>
+            <template data-project-scenario data-en="A sales representative preparing an outreach list filters the company directory and reviews relevant records directly in the browser. The case focuses on the steps between opening the database and finding a usable shortlist." data-pl="Handlowiec przygotowujący listę kontaktów filtruje katalog i przegląda pasujące firmy w przeglądarce. Przypadek pokazuje drogę od otwarcia bazy do uzyskania krótkiej listy." data-uk="Менеджер із продажів готує список контактів, фільтрує каталог і переглядає потрібні компанії в браузері. Кейс показує шлях від відкриття бази до отримання короткого списку."></template>
+            <template data-project-hire data-en="I built a searchable sales interface around company records and connected it to a Node.js and Prisma data layer." data-pl="Zbudowałem interfejs wyszukiwania firm i połączyłem go z warstwą danych Node.js i Prisma." data-uk="Я створив інтерфейс пошуку компаній і підключив шар даних на Node.js та Prisma."></template>
+            <template data-project-freelance data-en="The sales team can narrow down a company database on screen and focus on relevant records." data-pl="Zespół sprzedaży może zawęzić bazę firm bezpośrednio w interfejsie." data-uk="Команда продажів може звузити список компаній безпосередньо в інтерфейсі."></template>
+            <template data-project-methods data-en="The workflow separates browsing and filtering in the interface from access to company records through the data layer." data-pl="Przeglądanie i filtrowanie odbywa się w interfejsie, a warstwa danych zapewnia dostęp do rekordów firm." data-uk="Перегляд і фільтрація відбуваються в інтерфейсі, а шар даних забезпечує доступ до записів компаній."></template>
+            <template data-project-implementation data-en="React and TypeScript provide the filterable sales interface. Node.js and Prisma handle the data layer, so the interface can focus on how the sales team browses and narrows company records." data-pl="React i TypeScript tworzą interfejs sprzedażowy z filtrami. Node.js i Prisma obsługują warstwę danych, a interfejs pozwala zespołowi przeglądać i zawężać listę firm." data-uk="React і TypeScript формують інтерфейс із фільтрами. Node.js і Prisma відповідають за шар даних, а команда продажів може переглядати й звужувати список компаній."></template>
             <dl class="spec">
               <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
               <dd data-en="A paying client needed company databases and lead lists usable by a sales team, not a spreadsheet dump."
@@ -656,19 +845,30 @@ html:has(.audience-dialog[open]){overflow:hidden}
               <span class="order-state" data-en="Live" data-pl="Wdrożony" data-uk="Онлайн">Live</span>
             </div>
             <h3>Secure Mini Social</h3>
+            <a class="case-link" href="/projects/secure-mini-social.html" data-case-link="/projects/secure-mini-social.html" data-en="Secure Mini Social case study" data-pl="Opis projektu Secure Mini Social" data-uk="Кейс Secure Mini Social">Secure Mini Social case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Session-based access.</strong> React renders route states for signed-in and signed-out visitors. Node.js checks the session and access to account data at the server boundary. Registration, login, and protected access make up the core workflow."
+                 data-pl="<strong>Dostęp oparty na sesji.</strong> React pokazuje różne stany ekranów po zalogowaniu i wylogowaniu. Node.js sprawdza sesję i dostęp do danych po stronie serwera. Główny scenariusz obejmuje rejestrację, logowanie i dostęp chroniony."
+                 data-uk="<strong>Доступ на основі сесії.</strong> React відображає різні стани екранів для гостей і користувачів. Node.js перевіряє сесію та доступ до даних на сервері. Основний сценарій складається з реєстрації, входу й захищеного доступу."></p>
+            </template>
+            <template data-project-scenario data-en="A reviewer can register, sign in, and open a protected screen. Signing out and trying to revisit that screen demonstrates the boundary between public pages and account-only data." data-pl="Osoba oceniająca może utworzyć konto, zalogować się i otworzyć chroniony ekran. Wylogowanie i próba ponownego otwarcia pokazują granicę między stronami publicznymi a danymi konta." data-uk="Під час перегляду демо можна створити акаунт, увійти й відкрити захищений екран. Вихід і повторна спроба показують межу між публічними сторінками та даними акаунта."></template>
+            <template data-project-hire data-en="I built an account and session flow with separate client and server responsibilities." data-pl="Zbudowałem obsługę kont i sesji z podziałem odpowiedzialności między klientem a serwerem." data-uk="Я реалізував сценарії акаунтів і сесій із розподілом відповідальності між клієнтом та сервером."></template>
+            <template data-project-freelance data-en="The demo shows the sign-up and sign-in experience for a product with a personal area." data-pl="Demo pokazuje rejestrację i logowanie w produkcie z prywatną strefą użytkownika." data-uk="Демо показує реєстрацію та вхід до продукту з особистим кабінетом."></template>
+            <template data-project-methods data-en="Protected screens depend on session state. Server-side access checks determine what account data a request can use." data-pl="Chronione ekrany zależą od sesji. Serwer sprawdza, do których danych konta ma dostęp dane żądanie." data-uk="Захищені екрани залежать від стану сесії. Сервер перевіряє, до яких даних акаунта має доступ запит."></template>
+            <template data-project-implementation data-en="The React client handles registration, login, and protected screens. The Node.js server manages sessions and access checks so each user works with their own data." data-pl="Klient React obsługuje rejestrację, logowanie i chronione ekrany. Serwer Node.js zarządza sesjami i sprawdza dostęp, aby każdy użytkownik pracował na własnych danych." data-uk="Клієнт на React відповідає за реєстрацію, вхід і захищені екрани. Сервер Node.js керує сесіями та перевіряє доступ, щоб користувач працював зі своїми даними."></template>
             <dl class="spec">
               <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
-              <dd data-en="Build the part most portfolios skip: real accounts, real sessions, real access control."
-                  data-pl="Zbudować to, co większość portfolio pomija: prawdziwe konta, sesje i kontrolę dostępu."
-                  data-uk="Зробити те, що більшість портфоліо пропускає: справжні акаунти, сесії та контроль доступу.">Build the part most portfolios skip: real accounts, real sessions, real access control.</dd>
+              <dd data-en="Build a small social app to demonstrate account registration, sign-in, and access to personal data."
+                  data-pl="Zbudować małą aplikację społecznościową pokazującą rejestrację, logowanie i dostęp do własnych danych."
+                  data-uk="Створити невеликий соціальний застосунок, що показує реєстрацію, вхід і доступ до власних даних.">Build a small social app to demonstrate account registration, sign-in, and access to personal data.</dd>
               <dt data-en="Built" data-pl="Wykonano" data-uk="Зроблено">Built</dt>
               <dd data-en="Registration and login, session handling, protected routes, per-user state, client and server split cleanly."
                   data-pl="Rejestracja i logowanie, obsługa sesji, trasy chronione, stan per użytkownik, czysty podział klient–serwer."
                   data-uk="Реєстрація й вхід, робота з сесіями, захищені маршрути, стан для кожного користувача, чіткий поділ клієнта й сервера.">Registration and login, session handling, protected routes, per-user state, client and server split cleanly.</dd>
               <dt data-en="Why it matters" data-pl="Dlaczego to ważne" data-uk="Чому це важливо">Why it matters</dt>
-              <dd data-en="Auth is where junior code usually breaks. This is the project to open first."
-                  data-pl="Autoryzacja to miejsce, gdzie kod juniorów zwykle się sypie. Ten projekt otwórz jako pierwszy."
-                  data-uk="Авторизація — це місце, де код джуніорів зазвичай ламається. Цей проєкт варто відкрити першим.">Auth is where junior code usually breaks. This is the project to open first.</dd>
+              <dd data-en="The demo shows how registration, sessions, and account-level access fit together."
+                  data-pl="Demo pokazuje, jak rejestracja, sesje i dostęp do konta działają razem."
+                  data-uk="Демо показує, як разом працюють реєстрація, сесії та доступ до даних акаунта.">The demo shows how registration, sessions, and account-level access fit together.</dd>
             </dl>
             <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Auth</span><span class="chip">Node.js</span></div>
             <div class="links">
@@ -686,6 +886,17 @@ html:has(.audience-dialog[open]){overflow:hidden}
               <span class="order-state" data-en="Live" data-pl="Wdrożony" data-uk="Онлайн">Live</span>
             </div>
             <h3>UrbanFood</h3>
+            <a class="case-link" href="/projects/urbanfood.html" data-case-link="/projects/urbanfood.html" data-en="UrbanFood case study" data-pl="Opis projektu UrbanFood" data-uk="Кейс UrbanFood">UrbanFood case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Client-side filtering and derived state.</strong> React renders the filtered menu from the selected category and search text. The cart total follows item quantities. TypeScript describes the interface data and Vite packages the responsive frontend."
+                 data-pl="<strong>Filtrowanie i stan pochodny.</strong> React wyświetla menu na podstawie kategorii i frazy. Suma koszyka wynika z ilości. TypeScript opisuje dane interfejsu, a Vite buduje responsywny frontend."
+                 data-uk="<strong>Клієнтська фільтрація й похідний стан.</strong> React відображає меню за категорією та пошуковим запитом. Підсумок кошика залежить від кількості позицій. TypeScript описує дані інтерфейсу, а Vite збирає адаптивний фронтенд."></p>
+            </template>
+            <template data-project-scenario data-en="A guest on a phone narrows the menu to a category, searches for a dish, and changes the portion count to compare totals. The event tabs and booking form show how the food court could serve visitors who are planning a visit." data-pl="Gość na telefonie zawęża menu do kategorii, wyszukuje danie i zmienia liczbę porcji, żeby porównać sumy. Zakładki wydarzeń i formularz pokazują ścieżkę planowania wizyty." data-uk="Гість із телефона вибирає категорію, шукає страву та змінює кількість порцій, щоб порівняти суми. Вкладки подій і форма бронювання показують шлях для тих, хто планує візит."></template>
+            <template data-project-hire data-en="I built the frontend, including responsive navigation, interactive menu state, quantity controls, and form validation." data-pl="Zbudowałem frontend, w tym responsywną nawigację, interaktywne menu, zmianę ilości i walidację formularza." data-uk="Я розробив фронтенд: адаптивну навігацію, інтерактивне меню, зміну кількості та валідацію форми."></template>
+            <template data-project-freelance data-en="The food court concept gives visitors one place to browse dishes, estimate their order total, see events, and try the table booking form." data-pl="Koncepcja food courtu łączy przeglądanie dań, szacowanie kosztu zamówienia, wydarzenia i formularz rezerwacji." data-uk="Концепт фудкорту дає змогу переглянути страви, оцінити суму замовлення, знайти події та спробувати форму бронювання столика."></template>
+            <template data-project-methods data-en="Search and category controls narrow the menu on the page. Quantity changes update the total immediately. Event tabs, section links, and the mobile menu support navigation through the same page." data-pl="Wyszukiwarka i kategorie zawężają menu. Zmiana ilości od razu aktualizuje sumę. Zakładki wydarzeń, odnośniki i menu mobilne ułatwiają nawigację." data-uk="Пошук і категорії звужують меню. Зміна кількості відразу оновлює суму. Вкладки подій, посилання на секції й мобільне меню допомагають орієнтуватися на сторінці."></template>
+            <template data-project-implementation data-en="React renders the menu and updates the results as the category or search query changes. The cart total reflects the selected items, and the table booking form validates entries. TypeScript provides types for the interface, and Vite builds the app." data-pl="React wyświetla menu i aktualizuje wyniki po zmianie kategorii lub zapytania. Suma koszyka odzwierciedla wybrane pozycje, a formularz rezerwacji stolika sprawdza dane. TypeScript typuje interfejs, a Vite buduje aplikację." data-uk="React відображає меню й оновлює результати після зміни категорії або пошуку. Сума кошика залежить від вибраних страв, а форма бронювання столика перевіряє введені дані. TypeScript типізує інтерфейс, Vite збирає застосунок."></template>
             <dl class="spec">
               <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
               <dd data-en="A food court ordering interface: browse, search, add to cart, book a table."
@@ -696,7 +907,9 @@ html:has(.audience-dialog[open]){overflow:hidden}
                   data-pl="Filtrowanie kategorii, wyszukiwarka dań, koszyk z sumą na żywo, walidowany formularz rezerwacji. React, TypeScript, Vite."
                   data-uk="Фільтр за категоріями, живий пошук страв, кошик із підсумком, валідована форма бронювання. React, TypeScript, Vite.">Category filtering, live dish search, cart with running total, validated booking form. React, TypeScript, Vite.</dd>
               <dt data-en="Result" data-pl="Efekt" data-uk="Результат">Result</dt>
-              <dd data-en="The closest thing here to a commerce front end." data-pl="Najbliższy tu odpowiednik frontu e-commerce." data-uk="Найближчий тут аналог фронтенду e-commerce.">The closest thing here to a commerce front end.</dd>
+              <dd data-en="A frontend prototype of the menu-to-cart flow, with an interactive booking form."
+                  data-pl="Prototyp frontendu od menu do koszyka z interaktywnym formularzem rezerwacji."
+                  data-uk="Фронтенд-прототип шляху від меню до кошика з інтерактивною формою бронювання.">A frontend prototype of the menu-to-cart flow, with an interactive booking form.</dd>
             </dl>
             <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Cart</span></div>
             <div class="links">
@@ -714,6 +927,17 @@ html:has(.audience-dialog[open]){overflow:hidden}
               <span class="order-state" data-en="Live" data-pl="Wdrożony" data-uk="Онлайн">Live</span>
             </div>
             <h3>ClearService</h3>
+            <a class="case-link" href="/projects/clearservice.html" data-case-link="/projects/clearservice.html" data-en="ClearService case study" data-pl="Opis projektu ClearService" data-uk="Кейс ClearService">ClearService case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Component-based UI and validation.</strong> React splits the page into service cards, price estimation, FAQ and booking. The calculator reacts to user choices, and the form checks required fields. TypeScript describes the data, while CSS adapts the layout to phones."
+                 data-pl="<strong>Komponenty i walidacja.</strong> React dzieli widok na usługi, kalkulator, FAQ i rezerwację. Kalkulator reaguje na wybory, a formularz sprawdza wymagane pola. TypeScript opisuje dane, a CSS dostosowuje układ do telefonów."
+                 data-uk="<strong>Компоненти й валідація.</strong> React ділить сторінку на послуги, калькулятор, FAQ і бронювання. Калькулятор реагує на вибір, а форма перевіряє обов’язкові поля. TypeScript описує дані, а CSS адаптує макет до телефона."></p>
+            </template>
+            <template data-project-scenario data-en="Someone comparing cleaning services can review examples and testimonials, use the calculator for an initial estimate, and complete the booking form. The FAQ covers common questions along the way." data-pl="Osoba porównująca usługi sprzątania może obejrzeć przykłady i opinie, uzyskać wstępną wycenę i wypełnić formularz. FAQ odpowiada po drodze na częste pytania." data-uk="Людина, яка порівнює послуги прибирання, може переглянути приклади й відгуки, оцінити вартість у калькуляторі та заповнити форму. FAQ відповідає на поширені запитання."></template>
+            <template data-project-hire data-en="I built a responsive React landing page with independent interactions for the estimate, form validation, FAQ, and mobile navigation." data-pl="Zbudowałem responsywny landing w React z osobnymi interakcjami kalkulatora, walidacji formularza, FAQ i nawigacji mobilnej." data-uk="Я розробив адаптивний лендинг на React з окремими сценаріями для калькулятора, валідації форми, FAQ та мобільної навігації."></template>
+            <template data-project-freelance data-en="Prospective customers can compare services, see before-and-after examples and testimonials, estimate a price, and fill in a booking request." data-pl="Potencjalni klienci mogą porównać usługi, zobaczyć zdjęcia przed i po oraz opinie, oszacować cenę i wypełnić zgłoszenie." data-uk="Потенційні клієнти можуть порівняти послуги, переглянути приклади до й після та відгуки, оцінити ціну й заповнити заявку."></template>
+            <template data-project-methods data-en="Service cards explain the choices before the estimate. The FAQ expands on demand and the before-and-after gallery shows the work visually. The form checks required information before submission." data-pl="Karty opisują usługi przed wyceną. FAQ rozwija się na żądanie, a galeria przed i po pokazuje efekty. Formularz sprawdza wymagane dane przed wysłaniem." data-uk="Картки пояснюють послуги до розрахунку ціни. FAQ розкривається за потреби, а галерея до й після показує результат. Форма перевіряє обов’язкові дані перед надсиланням."></template>
+            <template data-project-implementation data-en="React components organize the service sections, calculator, and booking form. The calculator gives visitors an estimate, and form validation checks their request details. TypeScript and Vite support development and builds." data-pl="Komponenty React porządkują sekcje usług, kalkulator i formularz. Kalkulator podaje orientacyjny koszt, a walidacja sprawdza dane zgłoszenia. TypeScript i Vite wspierają rozwój i budowanie strony." data-uk="Компоненти React організовують секції послуг, калькулятор і форму. Калькулятор показує орієнтовну вартість, а валідація перевіряє дані заявки. TypeScript і Vite використовуються для розробки та збірки."></template>
             <dl class="spec">
               <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
               <dd data-en="A cleaning company site whose only job is turning visitors into booking requests."
@@ -724,9 +948,9 @@ html:has(.audience-dialog[open]){overflow:hidden}
                   data-pl="Kalkulator ceny, walidowany formularz, karty usług, akordeon FAQ, galeria, nawigacja mobilna."
                   data-uk="Калькулятор ціни, валідована форма заявки, картки послуг, FAQ-акордеон, галерея, мобільна навігація.">Price calculator, validated booking form, service cards, FAQ accordion, gallery, mobile navigation.</dd>
               <dt data-en="Result" data-pl="Efekt" data-uk="Результат">Result</dt>
-              <dd data-en="Exactly the shape of job an agency subcontracts out."
-                  data-pl="Dokładnie taki typ zlecenia, jaki agencje oddają podwykonawcom."
-                  data-uk="Саме такий тип задач агенції віддають на субпідряд.">Exactly the shape of job an agency subcontracts out.</dd>
+              <dd data-en="The page brings service comparison, an initial estimate, and the booking form into one flow."
+                  data-pl="Strona łączy porównanie usług, wstępną wycenę i formularz w jednej ścieżce."
+                  data-uk="Сторінка об’єднує порівняння послуг, попередній розрахунок і форму заявки.">The page brings service comparison, an initial estimate, and the booking form into one flow.</dd>
             </dl>
             <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Forms</span></div>
             <div class="links">
@@ -744,6 +968,17 @@ html:has(.audience-dialog[open]){overflow:hidden}
               <span class="order-state" data-en="Demo" data-pl="Demo" data-uk="Демо">Demo</span>
             </div>
             <h3>ZERNO</h3>
+            <a class="case-link" href="/projects/zerno.html" data-case-link="/projects/zerno.html" data-en="ZERNO case study" data-pl="Opis projektu ZERNO" data-uk="Кейс ZERNO">ZERNO case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Responsive content structure.</strong> HTML organizes the menu into repeatable cards, CSS controls how they reflow, and JavaScript adds scroll reveals. Consistent fields let visitors compare brewing methods across products."
+                 data-pl="<strong>Responsywna struktura treści.</strong> HTML porządkuje menu w powtarzalne karty, CSS dostosowuje układ, a JavaScript odsłania treści przy przewijaniu. Jednolite pola ułatwiają porównanie metod parzenia."
+                 data-uk="<strong>Адаптивна структура вмісту.</strong> HTML організовує меню в повторювані картки, CSS адаптує макет, а JavaScript додає появу секцій під час прокручування. Однакові поля спрощують порівняння способів заварювання."></p>
+            </template>
+            <template data-project-scenario data-en="A café considering a seasonal coffee menu can use the same card for each drink. A visitor can compare brew methods at a glance, while the café can add a new offering without redesigning the page." data-pl="Kawiarnia planująca sezonowe menu może użyć tej samej karty dla każdego napoju. Gość szybko porówna metody parzenia, a kawiarnia doda pozycję bez przeprojektowania strony." data-uk="Кав’ярня, яка планує сезонне меню, може використати однакову картку для кожного напою. Гість швидко порівняє способи заварювання, а кав’ярня додасть нову позицію без переробки сторінки."></template>
+            <template data-project-hire data-en="I designed and implemented a responsive concept around a reusable coffee-menu card pattern." data-pl="Zaprojektowałem i wdrożyłem responsywną koncepcję z powtarzalnymi kartami kaw." data-uk="Я спроєктував і реалізував адаптивний концепт із повторюваними картками кави."></template>
+            <template data-project-freelance data-en="A specialty café can show its menu and brewing style in a format visitors can scan on a phone." data-pl="Kawiarnia specialty może pokazać menu i sposób parzenia w formacie przystosowanym do telefonu." data-uk="Кав’ярня може показати меню та спосіб приготування у форматі, який зручно переглядати з телефона."></template>
+            <template data-project-methods data-en="A consistent hierarchy keeps drink names and brew specifications readable when cards stack on small screens." data-pl="Stała hierarchia utrzymuje czytelność nazw i parametrów parzenia po ułożeniu kart w kolumnie." data-uk="Єдина ієрархія зберігає читабельність назв і параметрів приготування, коли картки стають в одну колонку."></template>
+            <template data-project-implementation data-en="A responsive single page presents coffee recipes as cards with dose, ratio, and temperature. The same card layout can be reused when adapting the concept to a different menu. Scroll reveals introduce content as visitors move down the page." data-pl="Responsywna strona pokazuje przepisy na kawę jako karty z dawką, proporcjami i temperaturą. Układ kart można wykorzystać ponownie przy zmianie menu. Kolejne sekcje pojawiają się podczas przewijania." data-uk="Адаптивна сторінка показує рецепти кави у картках із дозою, пропорцією й температурою. Структуру карток можна повторно використати для іншого меню. Секції з’являються під час прокручування."></template>
             <dl class="spec">
               <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
               <dd data-en="A pitch site for a specialty coffee shop, built to hand a real owner something concrete instead of a verbal pitch."
@@ -754,9 +989,9 @@ html:has(.audience-dialog[open]){overflow:hidden}
                   data-pl="Menu w formie kart z parametrami parzenia (dawka, ratio, temperatura), animacje przy przewijaniu, responsywna strona jednostronowa."
                   data-uk="Меню у вигляді карток із параметрами заварювання (доза, співвідношення, температура), анімації при скролі, повністю адаптивний односторінковий сайт.">Menu styled as brew-spec cards (dose, ratio, temperature), scroll reveals, fully responsive single page.</dd>
               <dt data-en="Result" data-pl="Efekt" data-uk="Результат">Result</dt>
-              <dd data-en="A template ready to customise per client in a day, used for in-person outreach to local businesses."
-                  data-pl="Szablon do personalizacji pod klienta w jeden dzień, używany przy bezpośrednich rozmowach z lokalnym biznesem."
-                  data-uk="Шаблон, який можна адаптувати під клієнта за день; використовується для особистих зустрічей з місцевим бізнесом.">A template ready to customise per client in a day, used for in-person outreach to local businesses.</dd>
+              <dd data-en="A reusable menu concept for specialty cafés, used as a visual example in conversations with local businesses."
+                  data-pl="Powtarzalna koncepcja menu dla kawiarni specialty, używana jako przykład w rozmowach z lokalnymi firmami."
+                  data-uk="Концепт меню для спешелті-кав’ярень, використаний як наочний приклад у розмовах із місцевими підприємцями.">A reusable menu concept for specialty cafés, used as a visual example in conversations with local businesses.</dd>
             </dl>
             <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive</span></div>
             <div class="links">
@@ -773,6 +1008,17 @@ html:has(.audience-dialog[open]){overflow:hidden}
               <span class="order-state" data-en="Demo" data-pl="Demo" data-uk="Демо">Demo</span>
             </div>
             <h3>ZALIZO</h3>
+            <a class="case-link" href="/projects/zalizo.html" data-case-link="/projects/zalizo.html" data-en="ZALIZO case study" data-pl="Opis projektu ZALIZO" data-uk="Кейс ZALIZO">ZALIZO case study</a>
+            <template data-project-principles>
+              <p data-en="<strong>Consistent comparison layout.</strong> HTML keeps the same order of plan information, CSS controls responsive layout and visual hierarchy, and JavaScript handles scroll reveals. Highlighting a plan keeps the comparison structure intact."
+                 data-pl="<strong>Spójny układ porównania.</strong> HTML zachowuje kolejność informacji o planie, CSS odpowiada za układ i hierarchię, a JavaScript za odsłanianie sekcji. Wyróżnienie planu zachowuje strukturę porównania."
+                 data-uk="<strong>Єдиний макет порівняння.</strong> HTML зберігає порядок інформації про тарифи, CSS відповідає за адаптивність та ієрархію, а JavaScript — за появу секцій. Виділення тарифу зберігає структуру порівняння."></p>
+            </template>
+            <template data-project-scenario data-en="A visitor weighing up a gym membership can compare three plans using the same information order in each card. Colors based on competition plates give each plan an identity while the pricing layout stays easy to scan." data-pl="Osoba rozważająca karnet porównuje trzy plany, bo informacje na każdej karcie są w tej samej kolejności. Kolory talerzy odróżniają pakiety, zachowując czytelny układ cen." data-uk="Відвідувач, який обирає абонемент, може зіставити три тарифи завдяки однаковій послідовності інформації в картках. Кольори змагальних дисків розрізняють пакети й зберігають читабельність цін."></template>
+            <template data-project-hire data-en="I designed and implemented a responsive pricing-led page that organizes three plans and gym statistics into reusable sections." data-pl="Zaprojektowałem i wdrożyłem responsywną stronę z trzema planami i statystykami siłowni w powtarzalnych sekcjach." data-uk="Я спроєктував і реалізував адаптивну сторінку з трьома тарифами та показниками залу в повторюваних секціях."></template>
+            <template data-project-freelance data-en="A strength gym can show memberships side by side and explain what makes the facility distinct." data-pl="Siłownia może zestawić karnety obok siebie i pokazać cechy obiektu." data-uk="Силовий зал може показати абонементи поруч і пояснити, чим вирізняється заклад."></template>
+            <template data-project-methods data-en="A consistent card structure keeps the plans comparable even though each has a different color. Scroll reveals are used on the presentation sections." data-pl="Spójna struktura kart pozwala porównać plany mimo różnych kolorów. Sekcje prezentacyjne pojawiają się podczas przewijania." data-uk="Єдина структура карток дає змогу порівняти тарифи попри різні кольори. Презентаційні секції з’являються під час прокручування."></template>
+            <template data-project-implementation data-en="Three pricing cards use the colors and weights of competition plates to distinguish memberships. A shared section layout organizes pricing, gym statistics, and scroll reveals on one page." data-pl="Trzy karty cenowe wykorzystują kolory i wagi talerzy zawodniczych, aby wyróżnić karnety. Wspólny układ sekcji łączy ceny, statystyki siłowni i animacje przewijania na jednej stronie." data-uk="Три картки тарифів використовують кольори й вагу змагальних дисків, щоб розрізняти абонементи. Спільна структура секцій поєднує ціни, показники залу й анімації прокручування на одній сторінці."></template>
             <dl class="spec">
               <dt data-en="Brief" data-pl="Zadanie" data-uk="Задача">Brief</dt>
               <dd data-en="A pitch site for a strength gym, with pricing as the main job of the page."
@@ -783,9 +1029,9 @@ html:has(.audience-dialog[open]){overflow:hidden}
                   data-pl="Trzy pakiety cenowe stylizowane na prawdziwe kolory i wagi talerzy zawodniczych (10/20/25 kg), bloki statystyk, animacje przy przewijaniu."
                   data-uk="Три тарифи, стилізовані під справжні змагальні диски за вагою й кольором (10/20/25 кг), блоки статистики, анімації при скролі.">Three pricing tiers styled after real competition plate weights and colours (10/20/25 kg), stat blocks, scroll reveals.</dd>
               <dt data-en="Result" data-pl="Efekt" data-uk="Результат">Result</dt>
-              <dd data-en="Same template logic as ZERNO, adapted to a different local business and price structure."
-                  data-pl="Ta sama logika szablonu co ZERNO, dostosowana do innej branży i innej struktury cenowej."
-                  data-uk="Та сама логіка шаблону, що й у ZERNO, адаптована під інший місцевий бізнес і іншу структуру цін.">Same template logic as ZERNO, adapted to a different local business and price structure.</dd>
+              <dd data-en="The concept demonstrates a pricing page for a strength gym, with three memberships and a layout that supports direct comparison."
+                  data-pl="Koncepcja pokazuje cennik siłowni z trzema karnetami i układem ułatwiającym porównanie."
+                  data-uk="Концепт показує сторінку цін силового залу з трьома абонементами та зручним порівнянням.">The concept demonstrates a pricing page for a strength gym, with three memberships and a layout that supports direct comparison.</dd>
             </dl>
             <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive</span></div>
             <div class="links">
@@ -911,6 +1157,9 @@ html:has(.audience-dialog[open]){overflow:hidden}
   var languageButtons=document.querySelectorAll("[data-language]");
   function setLang(lang){
     document.documentElement.lang=lang;
+    document.querySelectorAll("[data-case-link]").forEach(function(link){
+      link.href=(lang==="en"?"":"/"+lang)+link.dataset.caseLink;
+    });
     document.querySelectorAll("[data-"+lang+"]").forEach(function(el){
       el.innerHTML=el.getAttribute("data-"+lang);
     });
@@ -925,7 +1174,10 @@ html:has(.audience-dialog[open]){overflow:hidden}
   });
   var saved=null;
   try{saved=localStorage.getItem("lang")}catch(e){}
-  setLang(Object.hasOwn(langs,saved)?saved:"uk");
+  var browserLang=(navigator.languages||[navigator.language]).map(function(locale){
+    return locale.split("-")[0];
+  }).find(function(lang){return Object.hasOwn(langs,lang)});
+  setLang(Object.hasOwn(langs,saved)?saved:browserLang||"en");
 
   var dialog=document.getElementById("audience-dialog");
   var trigger=document.getElementById("audience-trigger");
@@ -933,10 +1185,14 @@ html:has(.audience-dialog[open]){overflow:hidden}
   var kort=document.getElementById("project-kort");
   var b2b=document.getElementById("project-b2b");
   var orders=kort.parentElement;
+  var projectDialog=document.getElementById("project-dialog");
+  var projectTitle=document.getElementById("project-dialog-title");
+  var projectTrigger;
   var entryUrl=new URL(window.location.href);
   var entryMode=entryUrl.searchParams.get("view");
 
   function setAudience(mode){
+    orders.dataset.view=mode;
     audienceContent.forEach(function(el){el.hidden=el.dataset.audience!==mode});
     var featured=mode==="hire"?kort:b2b;
     if(orders.firstElementChild!==featured) orders.prepend(featured);
@@ -946,6 +1202,84 @@ html:has(.audience-dialog[open]){overflow:hidden}
   }
 
   setAudience(entryMode==="hire"?"hire":"freelance");
+  [dialog,projectDialog].forEach(function(modal){
+    var startedOutside=false;
+    function isBackdrop(event){
+      if(event.target!==modal) return false;
+      var bounds=modal.getBoundingClientRect();
+      return event.clientX<bounds.left || event.clientX>bounds.right ||
+        event.clientY<bounds.top || event.clientY>bounds.bottom;
+    }
+    modal.addEventListener("pointerdown",function(event){startedOutside=isBackdrop(event)});
+    modal.addEventListener("click",function(event){
+      if(startedOutside && isBackdrop(event)) modal.close();
+      startedOutside=false;
+    });
+    modal.addEventListener("close",function(){startedOutside=false});
+  });
+  if(typeof projectDialog.showModal==="function"){
+    orders.querySelectorAll(".order").forEach(function(card){
+      var body=card.querySelector(".order-body");
+      var title=body.querySelector("h3").textContent;
+      var details=body.querySelector("[data-project-implementation]");
+      var button=document.createElement("button");
+      button.type="button";
+      button.className="btn order-open";
+      button.setAttribute("aria-haspopup","dialog");
+      button.setAttribute("aria-label",title);
+      button.dataset.en="Read case study";
+      button.dataset.pl="Zobacz opis projektu";
+      button.dataset.uk="Докладніше про проєкт";
+      button.textContent=button.dataset[document.documentElement.lang];
+      body.append(button);
+      card.classList.add("is-openable");
+
+      function openProject(){
+        projectTrigger=button;
+        projectTitle.textContent=title;
+        document.getElementById("project-overview").replaceChildren(body.querySelector(".spec:not([hidden])").cloneNode(true));
+        var lang=document.documentElement.lang;
+        var mode=orders.dataset.view;
+        var audienceCopy=body.querySelector("[data-project-"+mode+"]");
+        var headings={
+          hire:{en:"My role and decisions",pl:"Moja rola i decyzje",uk:"Моя роль і рішення"},
+          freelance:{en:"What the project delivers",pl:"Co daje projekt",uk:"Що дає проєкт"}
+        };
+        document.getElementById("project-audience-title").textContent=headings[mode][lang];
+        document.getElementById("project-audience-summary").textContent=audienceCopy.dataset[lang];
+        document.getElementById("project-scenario").textContent=body.querySelector("[data-project-scenario]").dataset[lang];
+        var implementation=[details.dataset[lang],body.querySelector("[data-project-methods]").dataset[lang]];
+        document.getElementById("project-implementation").replaceChildren(...implementation.map(function(copy){
+          var paragraph=document.createElement("p");
+          paragraph.textContent=copy;
+          return paragraph;
+        }));
+        document.getElementById("project-stack").replaceChildren(body.querySelector(".chips").cloneNode(true));
+        var principles=body.querySelector("[data-project-principles]").content.cloneNode(true);
+        principles.querySelectorAll("[data-"+lang+"]").forEach(function(paragraph){
+          paragraph.innerHTML=paragraph.dataset[lang];
+        });
+        document.getElementById("project-principles").replaceChildren(principles);
+        [["project-preview",card.querySelector(".shot img")],["project-links",body.querySelector(".links")]].forEach(function(pair){
+          var destination=document.getElementById(pair[0]);
+          var source=pair[1];
+          destination.replaceChildren();
+          destination.hidden=!source;
+          if(source) destination.append(source.cloneNode(true));
+        });
+        projectDialog.showModal();
+        projectDialog.scrollTop=0;
+      }
+
+      button.addEventListener("click",openProject);
+      card.addEventListener("click",function(event){
+        if(!event.target.closest("a,button") && window.getSelection().isCollapsed) openProject();
+      });
+    });
+    projectDialog.addEventListener("close",function(){
+      projectTrigger.focus({preventScroll:true});
+    });
+  }
   if(typeof dialog.showModal==="function"){
     trigger.hidden=false;
     trigger.addEventListener("click",function(){
